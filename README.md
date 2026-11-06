@@ -18,41 +18,150 @@ The dataset was released for the 2nd International Workshop on Information
 Heterogeneity and Fusion in Recommender Systems (HetRec 2011), held at ACM
 RecSys 2011.
 
-## Files
+## Dataset structure and mappings
 
-All data files are in [`hetrec2011-lastfm-2k/`](hetrec2011-lastfm-2k/). They are
-tab-separated and include a header row.
+All data files are in [`hetrec2011-lastfm-2k/`](hetrec2011-lastfm-2k/). The
+`.dat` files are tab-separated and include a header row. The dataset has two
+lookup tables (`artists.dat` and `tags.dat`) and four relationship tables.
+There is no separate user table: users are represented by anonymous integer
+IDs that recur across the relationship files.
 
-| File | Contents |
+At a high level, the files describe three kinds of connections:
+
+```text
+userID ──listens to──> artistID
+userID ──friends with──> friendID (another userID)
+userID ──assigns──> tagID ──to──> artistID
+```
+
+### `artists.dat` — artist lookup table
+
+One row identifies one artist.
+
+| Column | Meaning |
 | --- | --- |
-| `artists.dat` | Artist IDs, names, Last.fm URLs, and image URLs |
-| `tags.dat` | Tag IDs and tag values |
-| `user_artists.dat` | User–artist pairs and listening counts (`weight`) |
-| `user_friends.dat` | User friendship pairs |
-| `user_taggedartists.dat` | User–artist–tag assignments with calendar dates |
-| `user_taggedartists-timestamps.dat` | The same tag assignments with Unix timestamps in milliseconds |
-| `readme.txt` | Original dataset documentation, license, and citation details |
+| `id` | Unique artist identifier; referenced as `artistID` in other files |
+| `name` | Artist name |
+| `url` | Artist's Last.fm page |
+| `pictureURL` | URL of the artist image available when the data was collected |
 
-The main identifiers connect the files:
+For example, artist ID `51` maps to **Duran Duran**, and artist ID `52` maps
+to **Morcheeba**. The URLs are historical and may no longer be active.
 
-- `artistID` maps to `id` in `artists.dat`.
-- `tagID` maps to `tagID` in `tags.dat`.
-- `userID` identifies users consistently across the interaction, friendship,
-  and tagging files.
+### `tags.dat` — tag lookup table
+
+One row defines one descriptive tag.
+
+| Column | Meaning |
+| --- | --- |
+| `tagID` | Unique tag identifier; used in both tagged-artist files |
+| `tagValue` | Human-readable tag, such as `metal`, `chillout`, or `downtempo` |
+
+For example, `tagID = 13` maps to `chillout`.
+
+### `user_artists.dat` — listening relationships
+
+One row represents one user's listening activity for one artist.
+
+| Column | Meaning | Maps to |
+| --- | --- | --- |
+| `userID` | Anonymous user identifier | The same user namespace used in all user-related files |
+| `artistID` | Artist the user listened to | `artists.dat.id` |
+| `weight` | Number of times the user listened to that artist | Numeric interaction strength |
+
+Example: `(userID=2, artistID=51, weight=13883)` means user `2` listened to
+Duran Duran `13,883` times. This table can be treated as a weighted bipartite
+network between users and artists, or as a user–item interaction matrix for a
+recommender system.
+
+### `user_friends.dat` — social-network relationships
+
+One row connects two users.
+
+| Column | Meaning | Maps to |
+| --- | --- | --- |
+| `userID` | Source user | User IDs in the listening and tagging files |
+| `friendID` | A friend of the source user | The same ID namespace as `userID` |
+
+The friendships are bidirectional in the dataset. Thus, each undirected
+friendship is represented by two directed rows, one in each direction. There
+are 25,434 directed rows corresponding to 12,717 unique friendships. For graph
+analysis, use both rows for a directed representation or collapse each pair
+into one edge for an undirected representation.
+
+### `user_taggedartists.dat` — tag assignments with dates
+
+One row records a user applying a tag to an artist on a calendar date.
+
+| Column | Meaning | Maps to |
+| --- | --- | --- |
+| `userID` | User who assigned the tag | User IDs in the other relationship files |
+| `artistID` | Artist that was tagged | `artists.dat.id` |
+| `tagID` | Tag that was assigned | `tags.dat.tagID` |
+| `day` | Day of assignment | Calendar date component |
+| `month` | Month of assignment | Calendar date component |
+| `year` | Year of assignment | Calendar date component |
+
+Example: `(userID=2, artistID=52, tagID=13, day=1, month=4, year=2009)`
+means user `2` tagged Morcheeba with `chillout` on April 1, 2009.
+
+### `user_taggedartists-timestamps.dat` — tag assignments with timestamps
+
+This file describes the same type of user–artist–tag event as
+`user_taggedartists.dat`, but stores the time as one Unix timestamp rather than
+three calendar columns.
+
+| Column | Meaning | Maps to |
+| --- | --- | --- |
+| `userID` | User who assigned the tag | User IDs in the other relationship files |
+| `artistID` | Artist that was tagged | `artists.dat.id` |
+| `tagID` | Tag that was assigned | `tags.dat.tagID` |
+| `timestamp` | Assignment time in Unix milliseconds | Can be converted to a datetime |
+
+Use either tagged-artist file depending on the desired time representation;
+they are alternative versions of the same 186,479 assignments.
+
+### `readme.txt` — original documentation
+
+This is the documentation distributed with the dataset. It includes the
+original description, statistics, schemas, non-commercial-use terms, credits,
+contact information, and recommended citation.
+
+### Cross-file mapping reference
+
+| Identifier | Defined in | Referenced in |
+| --- | --- | --- |
+| Artist | `artists.dat.id` | `user_artists.dat.artistID` and both tagged-artist files' `artistID` |
+| Tag | `tags.dat.tagID` | Both tagged-artist files' `tagID` |
+| User | No separate lookup table | `userID` in all four relationship files and `friendID` in `user_friends.dat` |
+
+The listening and tagging tables can be enriched with artist names by joining
+`artistID` to `artists.dat.id`. The tagging tables can also be enriched with
+tag text by joining `tagID` to `tags.dat.tagID`. To combine listening or
+tagging behavior with the social graph, match their `userID` values to either
+endpoint in `user_friends.dat`.
 
 ## Loading the data
 
-For example, the listening data can be loaded with pandas:
+For example, load the listening data and map each `artistID` to its artist
+metadata with pandas:
 
 ```python
 import pandas as pd
 
-user_artists = pd.read_csv(
-    "hetrec2011-lastfm-2k/user_artists.dat",
-    sep="\t",
+data_dir = "hetrec2011-lastfm-2k"
+
+artists = pd.read_csv(f"{data_dir}/artists.dat", sep="\t")
+user_artists = pd.read_csv(f"{data_dir}/user_artists.dat", sep="\t")
+
+listening_with_names = user_artists.merge(
+    artists,
+    left_on="artistID",
+    right_on="id",
+    how="left",
 )
 
-print(user_artists.head())
+print(listening_with_names[["userID", "artistID", "name", "weight"]].head())
 ```
 
 ## License and citation
