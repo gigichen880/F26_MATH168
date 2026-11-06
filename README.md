@@ -48,16 +48,34 @@ One row identifies one artist.
 For example, artist ID `51` maps to **Duran Duran**, and artist ID `52` maps
 to **Morcheeba**. The URLs are historical and may no longer be active.
 
-### `tags.dat` — tag lookup table
+### `tags.dat` — user-created tag lookup table
 
-One row defines one descriptive tag.
+One row defines one descriptive tag. A tag is a free-form label that a Last.fm
+user attached to an artist. It is **not limited to musical genre**, and it
+should not be interpreted as an official or objective classification of the
+artist.
 
 | Column | Meaning |
 | --- | --- |
 | `tagID` | Unique tag identifier; used in both tagged-artist files |
 | `tagValue` | Human-readable tag, such as `metal`, `chillout`, or `downtempo` |
 
-For example, `tagID = 13` maps to `chillout`.
+Tags can describe many different aspects of an artist, including:
+
+| Tag type | Examples found in this dataset |
+| --- | --- |
+| Genre or style | `rock`, `electronic`, `chillout` |
+| Era | `80s` |
+| Mood or listening context | `sad`, `party` |
+| Geographic or cultural association | `british` |
+| Performer characteristic | `female vocalists`, `singer-songwriter` |
+| Instrumentation or sound | `guitar`, `instrumental` |
+| Personal reaction or behavior | `favorites`, `awesome`, `seen live` |
+
+For example, `tagID = 13` maps to `chillout`, while `tagID = 127` maps to
+`seen live`. The complete set forms a user-generated **folksonomy** rather than
+a controlled taxonomy. Tags may therefore be subjective, overlapping, highly
+specific, inconsistently formatted, or similar in meaning to other tags.
 
 ### `user_artists.dat` — listening relationships
 
@@ -91,7 +109,10 @@ into one edge for an undirected representation.
 
 ### `user_taggedartists.dat` — tag assignments with dates
 
-One row records a user applying a tag to an artist on a calendar date.
+One row records a user applying a tag to an artist on a calendar date. An
+artist can receive many different tags from many users, and a user can assign
+multiple tags to the same artist. These assignments capture users' perceptions
+and behavior, not just fixed properties of the music.
 
 | Column | Meaning | Maps to |
 | --- | --- | --- |
