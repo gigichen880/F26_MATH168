@@ -16,9 +16,7 @@ The primary analysis represents taste semantically using both listening and tag 
 2. Tags used for at least 5 artists and no more than 50% of tagged artists were retained. This left 2,216 tags and 97,702 nonzero artist–tag cells.
 3. Each artist–tag value was the number of distinct users applying the tag, transformed with TF–IDF:
 
-   ```math
-   T_{at}=\log(1+c_{at})\log\left(\frac{1+N_A}{1+df_t}\right).
-   ```
+   $$T_{at}=\log(1+c_{at})\log\left(\frac{1+N_A}{1+df_t}\right).$$
 
 4. Listening counts were transformed as $W_{ua}=\log(1+\text{plays}_{ua})$.
 5. Artist tag rows were L2-normalized before constructing the user taste matrix $X=WT$. Each user row was then L2-normalized.
@@ -81,7 +79,7 @@ We tested friendship–taste homophily by comparing all 12,717 unique friendship
 - Artist-tag profiles use the full dataset, including tags supplied by users in the analysis. A leave-one-user-out construction would be a useful additional sensitivity analysis if time permits.
 - Bootstrap intervals resample matched dyads and are descriptive; dyads share users and are not fully independent. The node-label permutation test is the primary inferential result because it preserves the network dyad structure.
 
-## Short presentation script
+## Summary
 
 > I asked whether Last.fm friends have more similar music taste than comparable non-friends. I combined log-transformed play counts with artist-tag profiles and measured cosine similarity. I matched each of the 12,717 friendships to a non-friend pair on friendship degree and listening activity. Average similarity was 0.682 for friends and 0.502 for matched non-friends, a gap of 0.180. The node-label permutation test gave a p-value below 0.001, and the gap stayed positive with three alternative listening profiles. The data show an association and leave open whether friends influence each other or people with similar tastes become friends.
 
