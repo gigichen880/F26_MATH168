@@ -10,17 +10,16 @@ music tastes than degree- and activity-matched non-friends.
 friendship_homophily/
 ├── README.md
 ├── friendship_homophily.py       # Complete Python implementation
-├── friendship_homophily.R        # Equivalent R implementation
 ├── requirements.txt              # Python dependencies
 └── results/
     ├── FRIENDSHIP_HOMOPHILY.md    # Methods, results, limitations, presentation script
-    ├── figures/                   # R and Python presentation figures
+    ├── figures/                   # Presentation figures
     └── tables/                    # Summary, balance, and pair-level CSV outputs
 ```
 
 The raw dataset remains in the repository-level
-`hetrec2011-lastfm-2k/` directory so it is not duplicated. Both implementations
-locate that dataset and write into this directory regardless of the current
+`hetrec2011-lastfm-2k/` directory. The Python script
+locates that dataset and writes into this directory regardless of the current
 working directory.
 
 ## Python quick start
@@ -34,22 +33,12 @@ python3 -m pip install -r friendship_homophily/requirements.txt
 python3 friendship_homophily/friendship_homophily.py
 ```
 
-The Python implementation writes tables with a `_python.csv` suffix and figures
-with a `_python.png` suffix under `friendship_homophily/results/`.
-
-## R quick start
-
-The R implementation requires `data.table`, `Matrix`, `ggplot2`, and `scales`.
-Run it from the repository root with:
-
-```bash
-Rscript friendship_homophily/friendship_homophily.R
-```
+The script writes [CSV tables](results/tables/) and [PNG figures](results/figures/).
 
 ## Main result
 
 Using the primary tag-semantic profile, friends had mean cosine similarity
-0.682 compared with approximately 0.50 for matched non-friends. The difference
+0.682 compared with 0.502 for matched non-friends. The difference
 was positive under all four profile definitions, with node-label permutation
 tests producing `p < 0.001`.
 

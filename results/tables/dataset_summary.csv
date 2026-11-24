@@ -1,0 +1,21 @@
+category,value
+Users,1892
+Artists in lookup,17632
+Tags in lookup,11946
+User-artist interactions,92834
+Total recorded plays,69183975
+Directed friendship rows,25434
+Unique undirected friendships,12717
+Friendship density,0.007108893467778271
+Mean friendship degree,13.44291754756871
+Degree assortativity,0.11142202754566857
+Friendship triangles,19690
+Global transitivity,0.13375631759143525
+Mean local clustering (degree >= 2),0.20896551394120097
+Connected components,20
+Users in largest component,1843
+Largest-component share,0.9741014799154334
+Tag assignments,186479
+Users assigning tags,1892
+Artists receiving tags,12523
+Tags used,9749

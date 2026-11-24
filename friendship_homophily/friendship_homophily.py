@@ -294,7 +294,7 @@ def main() -> None:
         )
     balance = pd.DataFrame(balance_rows)
     balance.to_csv(
-        TABLE_DIR / "homophily_matching_balance_python.csv", index=False
+        TABLE_DIR / "homophily_matching_balance.csv", index=False
     )
 
     print("Computing similarities, intervals, and permutation tests...")
@@ -375,9 +375,9 @@ def main() -> None:
         )
 
     summary = pd.DataFrame(summary_rows)
-    summary.to_csv(TABLE_DIR / "homophily_summary_python.csv", index=False)
+    summary.to_csv(TABLE_DIR / "homophily_summary.csv", index=False)
     pair_results.to_csv(
-        TABLE_DIR / "homophily_pair_similarities_python.csv", index=False
+        TABLE_DIR / "homophily_pair_similarities.csv", index=False
     )
     profile_summary = pd.DataFrame(
         {
@@ -408,7 +408,7 @@ def main() -> None:
         }
     )
     profile_summary.to_csv(
-        TABLE_DIR / "homophily_profile_summary_python.csv", index=False
+        TABLE_DIR / "homophily_profile_summary.csv", index=False
     )
 
     # Forest plot.
@@ -443,7 +443,7 @@ def main() -> None:
     ax.spines[["top", "right", "left"]].set_visible(False)
     fig.tight_layout()
     fig.savefig(
-        FIGURE_DIR / "10_homophily_effects_python.png", dpi=300, bbox_inches="tight"
+        FIGURE_DIR / "homophily_effects.png", dpi=300, bbox_inches="tight"
     )
     plt.close(fig)
 
@@ -473,7 +473,7 @@ def main() -> None:
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     fig.savefig(
-        FIGURE_DIR / "11_semantic_similarity_distributions_python.png",
+        FIGURE_DIR / "semantic_similarity_distributions.png",
         dpi=300,
         bbox_inches="tight",
     )
