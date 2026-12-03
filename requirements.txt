@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+networkx
+matplotlib
+jupyter
+# optional: embedding-based tag merging and method B
+sentence-transformers

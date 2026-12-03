@@ -1,0 +1,1469 @@
+artistID,name,listeners,tag_coarse,tag_fine,listen_coarse,listen_fine
+2,Diary of Dreams,12,4,13,3,10
+6,Moonspell,10,2,7,4,11
+7,Marilyn Manson,133,4,13,2,5
+8,DIR EN GREY,12,1,21,10,22
+9,Combichrist,24,4,13,3,10
+12,Behemoth,19,2,12,4,11
+13,Hocico,10,4,13,3,10
+15,Dimmu Borgir,26,2,7,4,11
+18,The Crüxshadows,10,4,13,3,10
+19,:wumpscut:,13,4,13,3,10
+25,Cradle of Filth,26,2,7,4,11
+30,And One,32,4,13,3,10
+32,Covenant,16,4,13,3,10
+36,KMFDM,14,4,13,3,10
+39,Sopor Aeternus & The Ensemble of Shadows,11,4,13,3,10
+40,The Faint,14,0,0,0,3
+45,Mindless Self Indulgence,39,4,13,2,7
+51,Duran Duran,111,4,11,3,4
+52,Morcheeba,23,7,10,6,6
+53,Air,75,7,10,6,6
+54,Hooverphonic,18,7,10,6,6
+55,Kylie Minogue,298,1,1,1,0
+56,Daft Punk,151,1,1,6,6
+57,Thievery Corporation,19,7,10,6,6
+58,Goldfrapp,82,7,10,0,14
+59,New Order,107,4,11,3,4
+61,Talk Talk,25,4,11,3,4
+63,Enigma,41,7,9,3,6
+64,Röyksopp,71,7,10,6,6
+65,Coldplay,369,0,16,0,1
+66,Faithless,19,7,10,6,6
+67,Madonna,429,1,1,1,0
+68,Icehouse,17,4,11,3,4
+69,Sade,29,3,20,6,6
+70,Moby,85,7,10,6,6
+71,Dido,57,8,8,1,0
+72,Depeche Mode,282,4,11,3,4
+75,Camouflage,32,4,11,3,4
+76,Electronic,15,1,1,3,4
+77,George Michael,43,3,3,3,4
+80,Groove Armada,14,7,10,6,6
+81,Portishead,107,7,10,6,6
+84,Cut Copy,41,1,1,6,6
+85,Spandau Ballet,21,4,11,3,4
+86,Katie Melua,18,3,20,6,6
+88,Gorillaz,124,7,10,0,1
+89,Lady Gaga,611,1,1,1,0
+91,Nik Kershaw,11,4,11,3,4
+93,Jean-Michel Jarre,16,7,9,3,2
+95,Simply Red,13,3,3,3,4
+96,Fleetwood Mac,42,6,5,3,4
+97,Duffy,80,3,3,1,0
+98,Japan,22,4,11,3,4
+99,INXS,49,4,11,3,4
+100,ABC,19,4,11,3,4
+103,Max Richter,12,7,9,6,15
+107,Burial,24,7,10,6,6
+152,Porcupine Tree,71,6,17,4,11
+153,De/Vision,33,4,13,3,10
+154,Radiohead,393,0,16,0,1
+155,Robbie Williams,77,0,16,1,0
+156,VAST,10,0,0,3,10
+157,Michael Jackson,266,3,3,1,0
+159,The Cure,229,4,11,3,4
+161,Enrique Iglesias,121,11,19,1,0
+162,God Is an Astronaut,49,7,9,6,15
+163,Pink Floyd,258,6,17,5,2
+166,The Cranberries,70,0,0,0,1
+167,Scissor Sisters,47,1,1,1,14
+170,Mew,35,0,9,0,15
+171,Stereophonics,34,0,16,0,1
+172,Garbage,83,0,0,3,4
+173,Placebo,242,0,16,0,1
+174,Infected Mushroom,26,1,1,6,6
+175,Delerium,13,7,10,6,6
+176,Scorpions,76,6,5,5,19
+180,Roxette,49,1,5,1,4
+181,Paradise Lost,25,2,7,4,11
+182,Keane,129,0,16,0,1
+183,Jamiroquai,33,3,3,4,11
+184,James Blunt,61,8,4,0,1
+186,Blackfield,25,6,17,4,11
+187,a-ha,97,4,11,3,4
+188,Opeth,68,2,17,4,11
+189,Poets of the Fall,21,0,0,2,5
+190,Muse,400,0,16,0,1
+191,OneRepublic,82,0,4,1,0
+192,Elton John,38,6,5,3,2
+193,Tears for Fears,52,4,11,3,4
+195,Bright Eyes,43,8,8,0,3
+196,Beirut,75,8,8,0,3
+197,Tom Waits,50,3,20,0,3
+198,System of a Down,181,9,6,2,5
+199,Arcade Fire,128,0,0,0,3
+200,Gogol Bordello,13,5,2,0,3
+202,CAKE,20,0,0,0,3
+203,Blur,114,0,16,0,1
+204,Damien Rice,52,8,8,7,23
+205,Andrew Bird,20,8,8,0,3
+206,Beck,84,8,8,0,1
+207,Arctic Monkeys,248,0,16,0,1
+208,Babyshambles,40,0,16,0,1
+209,My Chemical Romance,157,5,2,2,7
+210,Bloc Party,85,0,16,0,1
+211,The Decemberists,23,8,8,0,3
+212,Bob Dylan,108,8,5,5,2
+215,Jeff Buckley,39,8,8,0,3
+217,Death Cab for Cutie,134,0,0,0,3
+219,M. Ward,12,8,8,0,3
+220,Red Hot Chili Peppers,222,0,0,8,17
+221,Travis,69,0,16,0,1
+222,Modest Mouse,59,0,0,0,3
+223,Band of Horses,42,8,8,0,3
+225,Interpol,125,0,0,0,1
+226,Queens of the Stone Age,115,9,6,8,17
+227,The Beatles,480,6,5,5,2
+228,Kings of Leon,235,0,0,0,1
+229,The Killers,304,0,0,0,1
+230,Green Day,236,5,2,2,7
+231,Devendra Banhart,27,8,8,0,3
+233,Nine Inch Nails,138,4,13,8,17
+234,Nirvana,258,9,6,8,17
+235,Eels,22,0,0,0,3
+236,Clap Your Hands Say Yeah,13,0,0,0,3
+237,Thom Yorke,42,1,1,0,15
+238,Massive Attack,111,7,10,6,6
+239,Keyshia Cole,19,3,3,1,21
+241,Toni Braxton,26,3,3,1,21
+245,Bob Marley & The Wailers,28,5,19,9,12
+246,Adriana Calcanhotto,21,10,18,7,13
+249,Common,11,3,14,9,12
+250,Bob Marley,50,5,19,8,16
+251,Whitney Houston,51,3,3,1,21
+253,Bryan Adams,25,6,5,3,4
+256,Kid Abelha,16,10,18,1,13
+257,Mariah Carey,241,3,3,1,0
+258,Tina Turner,20,3,3,1,2
+261,Marisa Monte,30,10,18,7,13
+262,Mary J. Blige,22,3,3,1,21
+265,Céline Dion,82,1,4,1,0
+266,Erykah Badu,18,3,3,1,21
+267,Nas,27,3,14,9,12
+271,Mos Def,14,3,14,9,12
+276,Gang Starr,14,3,14,9,12
+278,2Pac,30,3,14,9,12
+279,Brandy,37,3,3,1,21
+283,Ana Carolina,38,10,18,1,13
+285,Janet Jackson,91,3,3,1,21
+288,Rihanna,484,3,3,1,0
+289,Britney Spears,522,1,4,1,0
+290,Jordin Sparks,89,3,3,1,0
+291,Kelly Clarkson,260,1,4,1,0
+292,Christina Aguilera,407,3,3,1,0
+293,Ashlee Simpson,128,1,4,1,0
+294,Leona Lewis,160,3,3,1,0
+295,Beyoncé,397,3,3,1,0
+296,Sugababes,81,3,3,1,0
+297,David Cook,21,0,0,1,0
+298,Lily Allen,243,1,1,1,0
+299,Jennifer Lopez,209,11,19,1,0
+300,Katy Perry,473,1,4,1,0
+301,Alicia Keys,148,3,3,1,0
+302,P!nk,305,1,4,1,0
+304,David Archuleta,51,3,3,1,0
+305,Katharine McPhee,32,3,3,1,0
+306,Black Eyed Peas,304,3,14,1,0
+307,Kate Voegele,25,1,4,1,0
+308,Kat DeLuna,43,3,3,1,0
+309,Danity Kane,33,3,3,1,21
+310,Nelly Furtado,161,3,3,1,0
+311,Natasha Bedingfield,81,3,3,1,0
+312,Cassie,18,3,3,1,21
+313,Allison Iraheta,14,1,4,1,0
+314,Ciara,106,3,3,1,21
+316,Alanis Morissette,131,8,4,1,0
+317,Keri Hilson,75,3,3,1,21
+318,Hilary Duff,169,1,4,1,0
+320,Fergie,96,3,3,1,0
+321,Jonas Brothers,82,1,4,1,0
+322,Ashanti,21,3,3,1,21
+323,The Saturdays,60,1,4,1,0
+324,Cobra Starship,107,5,2,1,0
+325,Ashley Tisdale,182,1,4,1,0
+326,JoJo,60,3,3,1,0
+327,Chris Brown,79,3,14,1,12
+328,David Guetta,155,1,1,1,0
+329,Justin Timberlake,140,3,3,1,0
+330,T.I.,57,3,14,9,12
+331,Kanye West,134,3,14,9,12
+332,Kelly Rowland,62,3,3,1,21
+333,Avril Lavigne,417,5,2,1,0
+340,Cher,55,1,1,1,0
+342,Colbie Caillat,69,8,4,1,0
+344,Taylor Swift,247,8,23,1,0
+346,Lena,13,0,0,1,0
+349,The Pussycat Dolls,233,3,3,1,0
+350,Monrose,13,3,3,1,0
+352,Cheryl Cole,128,3,3,1,0
+354,Sarah Connor,10,1,1,1,0
+355,Jason Mraz,60,8,4,1,23
+356,Brad Paisley,20,8,23,11,20
+359,Maria Mena,14,1,4,4,11
+360,Shania Twain,46,8,23,11,20
+362,A Fine Frenzy,36,8,8,1,0
+366,Jack Johnson,73,8,8,7,23
+367,BIG BANG,14,1,21,10,22
+370,Katatonia,37,2,17,4,11
+371,Skillet,45,9,6,2,5
+374,宇多田ヒカル,37,1,21,10,22
+375,浜崎あゆみ,37,1,21,10,22
+377,Linkin Park,280,9,6,2,5
+378,Evanescence,226,2,7,1,18
+380,Blackmore's Night,13,8,8,4,9
+383,Bad Religion,46,5,2,8,16
+386,Cascada,81,1,1,1,0
+389,Enya,48,7,9,11,18
+390,GACKT,10,1,21,10,22
+393,Super Junior,11,1,21,10,22
+400,2NE1,23,1,21,10,22
+403,The All-American Rejects,75,5,2,2,7
+405,The Rasmus,39,0,0,2,7
+407,Akira Yamaoka,33,7,10,2,5
+408,Crossfade,11,9,6,2,5
+412,blink-182,150,5,2,2,7
+416,The National,55,0,0,0,3
+418,Sigur Rós,153,7,9,6,15
+419,Tokyo Police Club,18,0,0,0,1
+420,The Kills,38,0,0,0,1
+421,Móveis Coloniais de Acaju,22,0,0,0,1
+422,Mombojó,11,10,18,7,13
+423,Bat for Lashes,57,8,8,0,14
+424,The Strokes,184,0,0,0,1
+425,Yeah Yeah Yeahs,128,0,0,0,1
+426,Rilo Kiley,21,0,0,0,3
+427,The Cribs,17,0,0,0,1
+428,The Libertines,58,0,16,0,1
+429,The Smiths,162,4,0,0,1
+430,Kate Nash,80,8,8,0,14
+432,Klaxons,77,1,1,0,1
+433,Broken Social Scene,35,7,9,0,3
+434,Spoon,29,0,0,0,3
+436,The Smashing Pumpkins,124,9,6,8,17
+437,She & Him,42,8,8,0,14
+438,O Teatro Mágico,17,10,18,7,13
+439,Los Hermanos,95,10,18,7,13
+440,Animal Collective,55,8,8,0,3
+441,Joy Division,141,4,11,0,1
+443,The Rakes,15,0,0,0,1
+444,múm,36,7,9,6,15
+445,Bon Iver,30,8,8,0,3
+447,Manu Chao,25,5,19,7,13
+450,She Wants Revenge,44,0,0,3,10
+453,Silverchair,35,9,6,8,17
+454,Jónsi,18,7,9,6,15
+455,Backstreet Boys,95,1,4,1,20
+456,Jesse McCartney,54,1,4,1,0
+457,Aaron Carter,10,1,4,1,20
+458,Justin Bieber,100,3,3,1,0
+459,*NSYNC,29,1,4,1,20
+460,Noize MC,17,3,14,12,15
+461,Miley Cyrus,286,1,4,1,0
+462,Blue,12,3,3,1,20
+463,Savage Garden,17,1,4,11,20
+464,3OH!3,152,1,1,1,0
+465,Jessica Simpson,64,8,23,1,0
+466,Ke$ha,362,1,1,1,0
+467,Darren Hayes,15,1,1,1,20
+468,Usher,91,3,3,1,12
+469,Nick Carter,13,1,4,1,20
+470,nevershoutnever!,46,5,2,2,7
+471,Metro Station,42,5,2,2,7
+472,3 Doors Down,55,9,6,2,5
+474,Craig David,13,3,3,1,20
+475,Eminem,204,3,14,9,12
+476,M. Pokora,13,3,3,1,0
+479,Westlife,24,1,4,1,20
+481,Simple Plan,86,5,2,2,7
+484,Ne-Yo,56,3,3,1,12
+485,Kelis,45,3,3,1,0
+486,30 Seconds to Mars,216,5,2,2,7
+487,The Birthday Massacre,38,4,13,3,10
+488,Three Days Grace,89,9,6,2,5
+489,Limp Bizkit,52,9,6,2,5
+490,Seether,29,9,6,2,5
+491,Fort Minor,15,3,14,2,5
+492,Funeral for a Friend,31,2,15,2,8
+493,Lostprophets,46,9,6,2,5
+494,Finch,16,2,15,2,5
+496,Cold,11,9,6,2,5
+497,Papa Roach,78,9,6,2,5
+498,Paramore,399,5,2,2,7
+499,Flyleaf,70,9,6,2,5
+500,Bullet for My Valentine,82,2,12,2,8
+501,Angels & Airwaves,35,5,2,2,7
+503,In Flames,67,2,12,4,11
+504,HIM,73,2,7,2,5
+506,Anathema,48,2,17,4,11
+507,Saosin,34,2,15,2,8
+510,P.O.D.,25,9,6,2,5
+511,U2,185,4,0,3,4
+512,Deftones,67,9,6,8,17
+514,Ill Niño,15,9,6,2,5
+515,Clan of Xymox,22,4,13,3,10
+516,Celldweller,14,4,13,2,5
+517,Korn,96,9,6,2,5
+518,Within Temptation,98,2,7,4,18
+519,Static-X,19,4,13,2,5
+521,happysad,14,5,2,0,16
+522,Lacrimosa,11,2,7,3,10
+523,Lindsay Lohan,125,1,4,1,0
+524,Jeffree Star,43,1,1,1,0
+525,Gwen Stefani,145,1,3,1,0
+526,La Roux,89,1,1,0,14
+527,Lil' Wayne,45,3,14,9,12
+528,Pixie Lott,118,1,4,1,0
+529,Paul van Dyk,10,1,1,6,6
+530,Alphabeat,27,1,1,0,14
+531,Taio Cruz,69,3,3,1,0
+532,Little Boots,68,1,1,0,14
+533,Oasis,210,0,16,0,1
+534,No Doubt,58,0,0,1,0
+535,Sophie Ellis-Bextor,66,1,1,1,0
+536,Good Charlotte,91,5,2,2,7
+537,The Used,73,2,15,2,7
+538,Maroon 5,140,0,4,1,0
+539,Gossip,30,0,0,0,1
+540,Fall Out Boy,130,5,2,2,7
+541,Space Cowboy,14,1,1,1,0
+542,Pitty,87,5,18,1,0
+543,Nicole Scherzinger,105,3,3,1,0
+544,Adam Lambert,153,1,5,1,0
+545,Flo Rida,41,3,14,1,12
+546,The Ting Tings,80,1,1,0,1
+547,Kid Cudi,44,3,14,9,12
+548,Ellie Goulding,77,0,1,0,14
+554,The Kinks,54,6,5,5,2
+562,The Who,92,6,5,5,2
+565,Howlin' Wolf,17,3,20,5,2
+567,Sam Cooke,10,3,3,5,2
+572,Ray Charles,14,3,20,5,2
+575,Aretha Franklin,22,3,20,5,2
+576,Marvin Gaye,11,3,3,5,2
+578,James Brown,10,3,3,5,2
+580,Muddy Waters,14,3,20,5,2
+583,John Lee Hooker,16,3,20,5,2
+585,Chuck Berry,20,6,5,5,2
+592,Ennio Morricone,15,7,9,4,9
+599,David Bowie,198,5,5,3,4
+601,Prince,32,3,3,3,4
+602,Iron & Wine,37,8,8,0,3
+603,Aphex Twin,65,7,10,6,6
+604,Kings of Convenience,50,8,8,0,3
+605,Beastie Boys,32,3,14,9,12
+606,José González,17,8,8,0,3
+607,Jethro Tull,40,6,17,5,2
+609,Nick Drake,29,8,8,0,3
+610,Miles Davis,27,3,20,5,2
+612,Talking Heads,26,4,11,0,3
+614,Pearl Jam,124,9,6,8,17
+615,Elliott Smith,75,8,8,0,3
+616,Squarepusher,20,7,10,6,6
+617,The Roots,18,3,14,9,12
+618,Belle and Sebastian,79,0,0,0,3
+619,A Tribe Called Quest,14,3,14,9,12
+620,Pulp,28,0,16,0,1
+621,The Album Leaf,22,7,9,6,15
+622,Sufjan Stevens,59,8,8,0,3
+627,Saint Etienne,11,7,10,3,4
+629,of Montreal,35,0,0,0,3
+630,Neil Young,40,8,5,5,2
+631,Einstürzende Neubauten,15,4,13,3,10
+632,Explosions in the Sky,57,7,9,6,15
+641,Laura Pausini,38,11,19,1,18
+644,Inna,25,1,1,1,0
+646,RBD,73,11,19,1,0
+674,Darin,26,3,3,1,0
+679,Glee Cast,249,1,3,1,0
+680,The Veronicas,126,1,4,1,0
+681,Demi Lovato,128,1,4,1,0
+682,Lights,20,5,2,2,8
+683,John Mayer,79,8,4,7,23
+686,Selena Gomez & the Scene,143,1,4,1,0
+687,All Time Low,77,5,2,2,7
+689,Florence + the Machine,159,8,8,0,14
+690,Marina & the Diamonds,62,8,8,0,14
+691,Owl City,89,1,2,1,0
+693,Hey Monday,41,5,2,2,7
+697,Sia,56,7,10,0,14
+701,Shakira,319,11,19,1,0
+703,The xx,82,0,0,0,14
+704,The Pretty Reckless,123,5,2,1,0
+705,Engenheiros do Hawaii,33,5,18,7,13
+706,AC/DC,180,6,5,5,2
+707,Metallica,224,2,7,4,9
+708,Capital Inicial,24,1,4,7,13
+709,The White Stripes,107,0,0,0,1
+710,Black Label Society,33,6,7,4,9
+712,Dire Straits,42,6,5,5,2
+714,Legião Urbana,61,5,18,7,13
+715,R.E.M.,96,0,0,0,1
+716,Kaiser Chiefs,75,0,16,0,1
+717,Electric Light Orchestra,29,6,17,3,2
+718,Johnny Cash,74,8,23,5,2
+720,Social Distortion,13,5,2,8,16
+722,ATB,30,1,1,6,6
+724,Ozzy Osbourne,66,6,7,5,19
+726,Apocalyptica,56,2,7,2,5
+727,Era,18,7,9,11,18
+728,Eric Clapton,53,6,5,5,2
+730,Eagles,31,6,5,5,2
+732,Alice Cooper,51,6,5,5,19
+733,John Lennon,64,6,5,5,2
+734,Bruce Springsteen,46,8,5,5,2
+735,The Rolling Stones,131,6,5,5,2
+744,Autechre,24,7,10,6,6
+747,Carbon Based Lifeforms,11,7,10,6,6
+748,Boards of Canada,69,7,10,6,6
+755,65daysofstatic,32,7,9,6,15
+756,Arovane,14,7,10,6,6
+757,Crystal Castles,110,1,1,0,1
+758,Психея,11,9,6,12,15
+763,Mono,15,7,9,6,15
+768,Enter Shikari,40,2,15,2,8
+769,Isis,20,7,9,6,15
+770,HORSE the band,10,2,12,6,15
+772,Proem,12,7,10,6,6
+779,Bring Me The Horizon,72,2,12,2,8
+782,Solar Fields,12,7,10,6,6
+785,Fear Factory,22,4,13,2,5
+786,Mandy Moore,27,1,4,1,0
+787,Paulina Rubio,16,11,19,1,18
+789,Dannii Minogue,15,1,1,1,0
+790,Belinda,65,11,19,1,0
+792,Thalía,26,11,19,1,0
+793,Hannah Montana,50,1,4,1,0
+794,A*Teens,12,1,4,1,0
+797,Emily Osment,51,1,4,1,0
+798,Geri Halliwell,12,1,4,1,0
+802,Anahí,67,11,19,1,0
+805,Parkway Drive,26,2,12,2,8
+806,Soilwork,23,2,12,4,11
+808,Rise Against,81,5,2,2,5
+809,The Black Dahlia Murder,13,2,12,2,8
+810,All That Remains,25,2,12,2,11
+811,Sonic Syndicate,17,2,12,2,11
+812,Dark Tranquillity,24,2,12,4,11
+813,As I Lay Dying,42,2,12,2,8
+814,Caliban,16,2,12,2,8
+815,Killswitch Engage,46,2,12,2,8
+816,A Day to Remember,77,2,15,2,8
+818,36 Crazyfists,19,2,12,2,8
+821,Amon Amarth,28,2,12,4,11
+823,August Burns Red,25,2,12,2,8
+824,Ensiferum,14,2,12,4,11
+825,Whitechapel,11,2,12,2,8
+830,Atreyu,49,2,12,2,8
+831,Emmure,11,2,12,2,8
+834,Five Finger Death Punch,19,2,12,4,11
+835,Scar Symmetry,11,2,12,4,11
+837,Eluveitie,17,2,12,4,11
+839,All Shall Perish,11,2,12,2,8
+840,Millencolin,19,5,2,8,16
+841,Slayer,81,2,7,4,9
+842,Despised Icon,12,2,12,2,8
+843,Pantera,72,2,7,4,9
+845,The Dillinger Escape Plan,22,2,12,2,8
+846,Lamb of God,33,2,7,4,8
+850,Haste the Day,12,2,12,2,8
+851,Manic Street Preachers,56,0,16,0,1
+852,The Stranglers,14,4,11,3,4
+854,Alice in Chains,80,9,6,8,17
+856,Soundgarden,35,9,6,8,17
+857,The Clash,92,5,2,8,16
+858,PJ Harvey,45,0,0,0,3
+859,Pixies,77,0,0,0,3
+860,Stone Temple Pilots,22,9,6,8,17
+861,Killing Joke,14,4,11,3,10
+862,Primal Scream,14,7,10,3,4
+863,The Velvet Underground,67,6,5,5,2
+864,Ministry,13,4,13,3,10
+867,Nick Cave and the Bad Seeds,25,4,11,0,3
+868,The Doors,139,6,5,5,2
+874,Roxy Music,21,5,5,3,4
+875,Bauhaus,30,4,11,3,10
+877,Alphaville,31,4,11,3,4
+878,Wolfsheim,12,4,13,3,10
+880,Nitzer Ebb,21,4,13,3,4
+881,Kyuss,14,6,5,8,17
+886,Dragonette,23,1,1,0,14
+889,Cyndi Lauper,58,4,11,1,0
+891,Jewel,18,8,23,1,20
+892,Dixie Chicks,17,8,23,11,20
+898,Tegan and Sara,52,0,0,0,3
+900,Annie Lennox,13,8,4,3,1
+903,Amy Winehouse,195,3,20,1,0
+905,Crowded House,16,1,4,3,4
+906,Girls Aloud,67,1,1,1,0
+907,Timbaland,104,3,14,1,0
+908,Vanessa Hudgens,76,3,3,1,0
+909,Delta Goodrem,16,1,4,1,0
+913,Destiny's Child,83,3,3,1,21
+915,Alexandra Burke,42,3,3,1,0
+917,Iron Maiden,177,2,7,4,9
+918,Megadeth,104,2,7,4,9
+920,Dream Theater,76,2,17,4,9
+922,Bruce Dickinson,26,2,7,4,9
+923,Children of Bodom,53,2,12,4,11
+924,Angra,24,2,7,4,9
+928,Helloween,40,2,7,4,9
+930,Nightwish,103,2,7,4,18
+932,Matanza,33,5,2,7,13
+936,Kamelot,25,2,7,4,9
+937,Stratovarius,19,2,7,4,9
+942,Iced Earth,19,2,7,4,9
+943,Nevermore,14,2,7,4,11
+944,Symphony X,14,2,7,4,9
+945,Journey,23,6,5,5,19
+946,Avantasia,21,2,7,4,9
+947,Testament,24,2,7,4,9
+949,Death,37,2,12,4,9
+951,Bon Jovi,84,6,22,5,19
+952,Skid Row,38,6,22,5,19
+953,Arch Enemy,39,2,12,4,11
+954,Kreator,36,2,7,4,9
+955,Epica,36,2,7,4,18
+956,Yngwie Malmsteen,19,2,7,4,9
+957,Blind Guardian,46,2,7,4,9
+959,Queen,208,6,5,5,2
+961,Tori Amos,63,8,4,0,14
+962,The Cardigans,37,0,0,0,14
+963,Yanni,13,7,9,3,2
+964,The Mars Volta,51,6,17,8,17
+965,Bush,19,9,6,8,17
+966,Nickelback,112,9,6,2,5
+967,Sixpence None the Richer,10,0,4,2,5
+968,Armin van Buuren,30,1,1,6,6
+969,Kasabian,89,0,16,0,1
+971,Zoé,11,0,0,0,1
+972,t.A.T.u.,108,1,1,1,0
+975,Santana,17,6,5,5,2
+977,At the Drive-In,22,2,15,8,16
+978,Disturbed,60,9,6,2,5
+980,Yelle,26,1,1,0,14
+981,Emilíana Torrini,13,7,10,6,15
+982,Foo Fighters,164,9,6,8,17
+985,Blondie,45,4,11,3,4
+986,Frank Sinatra,44,3,20,3,4
+989,The Donnas,18,5,2,0,16
+992,Chris Rea,10,6,5,3,2
+993,Simple Minds,35,4,11,3,4
+994,Howard Jones,12,4,11,3,4
+997,The Human League,43,4,11,3,4
+998,Orchestral Manoeuvres in the Dark,41,4,11,3,4
+999,Thompson Twins,15,4,11,3,4
+1001,Pet Shop Boys,93,4,11,3,4
+1004,Kim Wilde,11,4,11,3,4
+1009,Tiësto,34,1,1,6,6
+1013,Ultravox,32,4,11,3,4
+1014,Erasure,50,4,11,3,4
+1019,Yazoo,29,4,11,3,4
+1021,Groove Coverage,10,1,1,1,16
+1027,Heaven 17,12,4,11,3,4
+1032,Jessie J,70,3,3,1,0
+1034,Kerli,68,4,11,1,0
+1035,Breathe Carolina,24,2,15,2,8
+1037,Nicki Minaj,87,3,14,1,0
+1038,The Maine,25,5,2,2,7
+1040,Forever the Sickest Kids,21,5,2,2,7
+1041,Gloria,27,2,15,7,13
+1042,Bruno Mars,72,3,3,1,0
+1043,Boys Like Girls,82,5,2,2,7
+1044,Slipknot,112,9,6,2,5
+1045,Fresno,63,5,2,7,13
+1046,New Found Glory,34,5,2,2,7
+1047,McFly,69,1,4,1,7
+1048,The Kooks,130,0,16,0,1
+1051,Alesha Dixon,17,3,3,1,0
+1052,Pink,39,1,4,1,0
+1054,Camp Rock,16,1,4,1,0
+1055,Myslovitz,12,0,0,0,16
+1059,Alexz Johnson,14,1,4,1,0
+1061,Recoil,32,7,10,3,4
+1062,Ladytron,56,1,1,3,4
+1066,Ayria,17,4,13,3,10
+1072,Martin L. Gore,42,4,11,3,4
+1073,Kraftwerk,45,1,1,3,4
+1075,IAMX,66,1,1,0,6
+1076,Wham!,14,4,11,3,4
+1079,Billy Idol,27,4,11,3,4
+1081,Ace of Base,25,1,1,1,20
+1083,Siouxsie and the Banshees,43,4,11,3,4
+1089,Suede,38,0,16,0,1
+1090,Franz Ferdinand,173,0,16,0,1
+1091,AFI,48,5,2,2,5
+1094,Kent,11,0,0,0,1
+1097,Patrick Wolf,45,8,8,0,14
+1098,Björk,172,7,10,0,14
+1099,The Prodigy,76,1,1,6,6
+1100,Chiodos,21,2,15,2,8
+1101,These New Puritans,10,0,0,0,1
+1103,Iggy Pop,16,5,2,5,2
+1104,Rammstein,140,4,13,2,5
+1105,Jack's Mannequin,26,5,2,2,7
+1106,Phoenix,69,0,0,0,1
+1107,"The Good, the Bad & the Queen",11,0,16,0,1
+1109,Yann Tiersen,69,7,9,0,3
+1110,Rush,44,6,17,5,2
+1113,Ayreon,17,2,17,4,11
+1114,Tarja,31,2,7,4,18
+1116,Incubus,95,0,0,8,17
+1118,A Perfect Circle,62,6,17,8,17
+1119,Faith No More,52,9,6,8,17
+1122,The Police,58,4,11,3,4
+1126,Noir Désir,11,0,4,4,11
+1130,Ludwig van Beethoven,30,7,9,0,2
+1131,Tool,80,6,17,8,17
+1132,Joe Satriani,17,6,5,4,9
+1134,Agalloch,17,2,17,4,11
+1145,Stone Sour,46,9,6,2,5
+1150,Leonard Cohen,20,8,8,5,2
+1151,Editors,50,0,0,0,1
+1155,Hot Chip,45,1,1,0,3
+1156,Orbital,12,7,10,6,6
+1159,Architecture in Helsinki,12,0,0,0,3
+1160,Roy Orbison,10,6,5,5,2
+1163,Los Campesinos!,13,0,0,0,3
+1164,The Magnetic Fields,17,0,0,0,3
+1167,Antony and the Johnsons,29,8,8,0,3
+1179,Billy Talent,46,5,2,2,5
+1180,Escape The Fate,69,2,15,2,8
+1181,Silverstein,31,2,15,2,8
+1182,The Red Jumpsuit Apparatus,26,2,15,2,7
+1183,You Me At Six,24,5,2,2,7
+1184,The Blackout,10,2,15,2,8
+1185,Alesana,42,2,15,2,8
+1186,Sum 41,83,5,2,2,7
+1188,Asking Alexandria,34,2,15,2,8
+1189,Secondhand Serenade,14,5,2,2,7
+1191,Hadouken!,28,1,1,2,8
+1192,Four Year Strong,21,5,2,2,8
+1193,Mayday Parade,22,5,2,2,7
+1194,Hawthorne Heights,16,2,15,2,8
+1195,Alexisonfire,48,2,15,2,8
+1196,Suicide Silence,22,2,12,2,8
+1197,Senses Fail,18,2,15,2,8
+1198,We The Kings,28,5,2,2,7
+1200,Story of the Year,21,2,15,2,5
+1201,Cute Is What We Aim For,25,5,2,2,7
+1202,Melvins,17,9,6,3,10
+1203,Skinny Puppy,20,4,13,3,10
+1206,Misfits,50,5,2,8,16
+1213,Lush,11,0,9,0,3
+1216,Mastodon,31,2,17,8,17
+1222,Venetian Snares,23,7,10,6,6
+1226,Shpongle,13,7,10,6,6
+1231,The Dresden Dolls,16,0,0,0,3
+1239,Weezer,88,0,0,0,1
+1240,Them Crooked Vultures,10,9,6,8,17
+1241,Skank,27,1,4,7,13
+1242,The Beach Boys,55,6,5,5,2
+1243,Mika,91,1,1,1,0
+1244,Elvis Presley,95,6,5,5,2
+1246,Panic! At the Disco,135,5,2,2,7
+1247,The Calling,14,0,4,7,13
+1249,Guns N' Roses,161,6,22,5,19
+1253,Front Line Assembly,11,4,13,3,10
+1257,Overkill,15,2,7,4,9
+1260,Marduk,11,2,7,4,11
+1261,Sodom,19,2,7,4,9
+1264,Carcass,10,2,12,4,9
+1274,Sepultura,43,2,7,4,9
+1276,Immortal,13,2,7,4,11
+1281,Cannibal Corpse,20,2,12,4,11
+1292,mind.in.a.box,11,4,13,3,10
+1295,VNV Nation,22,4,13,3,10
+1297,Colony 5,10,4,13,3,10
+1298,Apoptygma Berzerk,23,4,13,3,10
+1300,Blutengel,20,4,13,3,10
+1303,Assemblage 23,13,4,13,3,10
+1338,HammerFall,21,2,7,4,9
+1339,Sonata Arctica,37,2,7,4,9
+1342,Gamma Ray,10,2,7,4,9
+1343,Queensrÿche,20,2,17,4,9
+1344,Annihilator,10,2,7,4,9
+1348,Alestorm,10,2,7,4,9
+1349,Rhapsody of Fire,11,2,7,4,9
+1350,Edguy,21,2,7,4,9
+1351,Tenacious D,32,9,6,4,9
+1358,Judas Priest,86,2,7,4,9
+1360,Motörhead,71,2,7,4,9
+1364,Exodus,20,2,7,4,9
+1366,W.A.S.P.,25,6,22,5,19
+1369,Black Sabbath,126,6,5,5,2
+1372,Deep Purple,76,6,5,5,2
+1375,Snow Patrol,115,0,16,0,1
+1376,White Lies,51,0,0,0,1
+1377,The Fray,78,0,16,2,5
+1378,Jimmy Eat World,48,5,2,2,7
+1379,Hurts,70,4,11,0,14
+1380,Blue October,15,0,0,2,8
+1382,David Gray,12,8,8,0,14
+1383,Imogen Heap,38,7,10,0,14
+1384,The Verve,39,0,16,0,1
+1385,Thirteen Senses,10,0,16,0,1
+1389,Eisley,16,0,0,0,3
+1390,Vampire Weekend,78,0,0,0,1
+1394,The Chemical Brothers,42,1,1,6,6
+1396,Digitalism,17,1,1,6,6
+1397,Fatboy Slim,14,1,1,6,6
+1398,Justice,52,1,1,6,6
+1400,MGMT,143,0,0,0,1
+1401,deadmau5,21,1,1,6,6
+1402,Ludacris,12,3,14,9,12
+1405,Simian Mobile Disco,13,1,1,6,6
+1406,The Offspring,85,5,2,2,5
+1409,Calvin Harris,42,1,1,6,6
+1410,Pendulum,42,1,1,2,5
+1411,King Crimson,31,6,17,5,2
+1412,Led Zeppelin,196,6,5,5,2
+1413,Genesis,37,6,17,5,2
+1414,Paul McCartney,52,6,5,5,2
+1415,Creedence Clearwater Revival,65,8,5,5,2
+1416,George Harrison,35,6,5,5,2
+1418,Mogwai,46,7,9,6,15
+1423,A Silver Mt. Zion,10,7,9,6,15
+1424,Cat Power,57,8,8,0,3
+1425,David Gilmour,24,6,17,5,2
+1426,The Jimi Hendrix Experience,42,6,5,5,2
+1427,Stevie Wonder,25,3,3,5,2
+1428,Dulce María,25,11,19,1,0
+1429,Christian Chávez,22,11,19,1,0
+1432,Tiziano Ferro,14,1,4,1,18
+1433,Daddy Yankee,12,5,19,9,12
+1441,Eva Simons,14,1,1,1,0
+1444,Akon,36,3,14,9,12
+1447,Lady Antebellum,49,8,23,1,20
+1449,Pitbull,33,3,14,9,12
+1450,Kristinia DeBarge,18,3,3,1,0
+1451,Girlicious,42,3,3,1,0
+1452,Willow Smith,37,3,3,1,0
+1453,Selena Gomez,37,1,4,1,0
+1455,B.o.B,61,3,14,1,0
+1456,Far East Movement,43,3,14,1,0
+1458,Miranda Cosgrove,39,1,4,1,0
+1459,Carrie Underwood,76,8,23,1,20
+1463,Amy Macdonald,30,8,8,1,0
+1464,ABBA,73,1,1,1,4
+1468,Kansas,16,6,17,5,2
+1469,The Mamas & The Papas,11,8,5,5,2
+1470,Lifehouse,69,0,6,2,5
+1475,Ricky Martin,29,11,19,1,0
+1481,Matt & Kim,13,0,0,0,14
+1486,Santigold,19,0,0,0,14
+1502,Rooney,15,0,0,0,1
+1504,Sonic Youth,59,0,9,0,3
+1505,Natalie Imbruglia,25,1,4,1,0
+1510,Black Rebel Motorcycle Club,32,0,0,0,1
+1511,Paolo Nutini,21,8,8,7,23
+1512,The Last Shadow Puppets,51,0,0,0,1
+1513,Ramones,104,5,2,8,16
+1515,The Fratellis,51,0,16,0,1
+1517,The Wombats,18,0,16,0,1
+1518,Mumford & Sons,14,8,8,0,1
+1519,Ryan Adams,24,8,23,0,1
+1520,The Hives,33,0,0,0,1
+1521,Morbid Angel,16,2,12,4,9
+1522,Destruction,15,2,7,4,9
+1527,Anthrax,28,2,7,4,9
+1528,Municipal Waste,12,2,7,4,9
+1531,Venom,12,2,7,4,9
+1533,Napalm Death,15,2,12,4,9
+1534,The Sisters of Mercy,30,4,13,3,10
+1541,The Devil Wears Prada,43,2,12,2,8
+1545,Raimundos,25,5,2,7,13
+1547,Hatebreed,20,2,12,2,8
+1556,Joss Stone,40,3,20,1,0
+1580,Paris Hilton,43,1,4,1,0
+1590,Skye Sweetnam,15,1,4,1,0
+1596,Christina Milian,22,3,3,1,21
+1601,Anastacia,31,3,3,1,0
+1609,Lykke Li,40,0,0,0,14
+1613,Jay-Z,83,3,14,9,12
+1620,OutKast,15,3,14,9,12
+1622,De La Soul,12,3,14,9,12
+1632,Metric,54,0,0,0,3
+1633,Fleet Foxes,38,8,8,0,3
+1639,Jimi Hendrix,70,6,5,5,2
+1641,The Game,14,3,14,9,12
+1643,Dave Matthews Band,21,0,0,4,11
+1645,Rancid,21,5,2,8,16
+1650,Anti-Flag,17,5,2,8,16
+1659,Cine,18,5,2,1,13
+1670,Black Veil Brides,11,2,15,2,8
+1672,Avenged Sevenfold,118,2,12,2,5
+1673,Tokio Hotel,43,5,2,1,7
+1681,Charlie Brown Jr.,33,1,4,7,13
+1684,Aly & AJ,46,1,4,1,0
+1686,Weird Al Yankovic,14,5,18,4,9
+1689,Bowling for Soup,18,5,2,2,7
+1694,Dolly Parton,11,8,23,11,20
+1700,Clint Mansell,29,7,9,6,15
+1703,The Cult,12,6,5,3,10
+1704,Unheilig,11,4,13,3,10
+1705,Hans Zimmer,45,7,9,6,18
+1707,Dead Can Dance,27,4,13,3,4
+1708,Philip Glass,13,7,9,6,18
+1709,Brian Eno,22,7,10,6,15
+1710,Therion,16,2,7,4,9
+1711,Eisbrecher,10,4,13,3,10
+1713,Dave Gahan,58,4,11,3,4
+1714,Oomph!,22,4,13,3,10
+1718,Ani DiFranco,10,8,8,0,3
+1731,Hammock,17,7,9,6,15
+1732,Joanna Newsom,14,8,8,0,3
+1738,Soulwax,10,1,1,6,6
+1743,Ludovico Einaudi,11,7,9,4,11
+1745,Apparat,25,7,10,6,6
+1747,Ólafur Arnalds,20,7,9,6,15
+1755,Chico Buarque,33,10,18,7,13
+1763,Maria Rita,12,10,18,7,13
+1764,Caetano Veloso,19,10,18,7,13
+1766,Little Joy,24,8,8,0,1
+1767,Carla Bruni,15,8,4,7,13
+1768,Pato Fu,15,0,0,7,13
+1772,Norah Jones,54,3,20,7,23
+1775,Cássia Eller,28,10,18,7,13
+1778,Eddie Vedder,21,9,6,8,17
+1781,Emilie Simon,17,7,10,0,14
+1786,Сплин,16,4,11,12,15
+1787,UNKLE,25,7,10,6,6
+1788,Агата Кристи,14,4,11,12,15
+1790,Archive,24,7,10,6,6
+1793,Schiller,15,7,10,6,6
+1795,Sting,31,6,5,3,4
+1797,Guano Apes,17,9,6,2,5
+1800,Amethystium,13,7,9,6,6
+1803,Mötley Crüe,51,6,22,5,19
+1804,T. Rex,21,5,5,5,19
+1806,Syd Barrett,17,6,5,5,2
+1807,The Runaways,23,5,2,5,16
+1808,Ratt,15,6,22,5,19
+1810,Def Leppard,40,6,22,5,19
+1811,Patti Smith,13,5,2,5,2
+1814,Sex Pistols,33,5,2,8,16
+1817,L7,10,9,6,8,17
+1820,Donna Summer,10,1,1,5,2
+1824,Zero 7,21,7,10,6,6
+1833,Nina Simone,22,3,20,7,23
+1835,The Cinematic Orchestra,13,7,10,6,6
+1844,Grace Jones,11,1,1,3,4
+1852,Red,24,9,6,2,5
+1853,blessthefall,32,2,15,2,8
+1854,Breaking Benjamin,69,9,6,2,5
+1857,YUI,17,1,21,10,22
+1858,Thrice,19,2,15,2,7
+1859,Thousand Foot Krutch,15,9,6,2,5
+1861,Heaven Shall Burn,11,2,12,4,11
+1863,Hollywood Undead,20,2,15,2,5
+1866,Yellowcard,46,5,2,2,7
+1868,A Skylit Drive,18,2,15,2,8
+1870,Dope,15,4,13,2,5
+1873,Audioslave,46,9,6,8,17
+1874,Hoobastank,27,5,2,2,5
+1878,Devo,15,4,11,3,4
+1881,XTC,15,4,11,3,4
+1883,The Cars,10,4,11,3,4
+1886,Gary Numan,36,4,11,3,4
+1888,Wire,15,4,11,0,3
+1889,Oingo Boingo,13,4,11,3,10
+1890,Sparks,10,4,11,3,4
+1891,Thomas Dolby,11,4,11,3,4
+1892,Eurythmics,34,4,11,3,4
+1895,Visage,14,4,11,3,4
+1897,John Foxx,11,4,11,3,4
+1901,They Might Be Giants,12,0,0,0,3
+1905,Shinedown,21,9,6,2,5
+1910,the GazettE,12,1,21,10,22
+1914,The 69 Eyes,21,2,7,3,10
+1918,동방신기,10,1,21,10,22
+1929,ASIAN KUNG-FU GENERATION,10,1,21,10,22
+1934,Adele,126,3,20,1,0
+1935,Solange,12,3,3,1,21
+1936,Jennifer Hudson,22,3,3,1,21
+1937,Michelle Williams,12,3,3,1,21
+1941,Gnarls Barkley,17,3,3,9,12
+1943,Flying Lotus,26,7,10,9,12
+1946,Madlib,16,3,14,9,12
+1947,Neutral Milk Hotel,24,8,8,0,3
+1950,Madvillain,12,3,14,9,12
+1954,Yeasayer,18,8,8,0,3
+1957,Pavement,25,0,9,0,3
+1958,The Flaming Lips,24,0,0,0,3
+1963,MF DOOM,17,3,14,9,12
+1964,Deerhunter,29,0,9,0,3
+1965,Four Tet,15,7,10,6,6
+1969,Prefuse 73,20,7,10,6,6
+1971,Laura Marling,17,8,8,0,14
+1974,Rage Against the Machine,68,9,6,8,17
+1976,The Black Keys,38,6,5,0,1
+1977,The Raconteurs,22,0,0,0,1
+1979,Cypress Hill,19,3,14,9,12
+1980,Czesław Śpiewa,10,8,8,0,16
+1983,The Knife,43,1,1,6,6
+1985,Chris Cornell,13,9,6,8,17
+1986,Metronomy,14,1,1,0,1
+1988,The Subways,33,0,0,0,1
+1990,Fever Ray,20,7,10,0,14
+1992,King Diamond,17,2,7,4,9
+1994,Devin Townsend,10,2,17,4,11
+2006,Pain of Salvation,27,2,17,4,11
+2009,DragonForce,10,2,7,4,9
+2013,Blue Öyster Cult,18,6,5,3,2
+2014,Lacuna Coil,52,2,7,4,18
+2018,September,28,1,1,1,0
+2019,Stacie Orrico,10,3,3,1,0
+2020,Leighton Meester,57,1,1,1,0
+2022,Melanie C,18,1,1,1,0
+2024,Emma Bunton,13,11,19,1,0
+2025,Simon Curtis,32,1,1,1,0
+2026,The Residents,13,4,13,3,10
+2027,Frankie Goes to Hollywood,10,4,11,3,4
+2029,Madness,16,4,11,3,4
+2030,Coil,18,4,13,3,10
+2031,Bee Gees,17,1,1,3,4
+2043,Cabaret Voltaire,11,4,13,3,10
+2044,Sarah Brightman,25,7,9,11,18
+2047,Andrea Bocelli,12,7,9,11,18
+2051,Josh Groban,19,7,9,11,18
+2055,Andrew Lloyd Webber,11,7,9,4,9
+2062,In This Moment,16,2,12,2,5
+2075,Gregorian,11,7,9,11,18
+2080,NX Zero,45,5,2,7,13
+2081,Dev,10,3,14,1,0
+2082,Marjorie Estiano,12,1,4,1,0
+2083,M.I.A.,80,3,3,1,14
+2086,Perfume,14,1,21,10,22
+2089,티아라,10,1,21,10,22
+2091,4minute,24,1,21,10,22
+2092,소녀시대,24,1,21,10,22
+2094,BoA,63,1,21,10,22
+2097,Brown Eyed Girls,10,1,21,10,22
+2101,Capsule,13,1,21,10,22
+2102,倖田來未,29,1,21,10,22
+2121,OK Go,25,0,0,0,1
+2130,Brandon Flowers,23,0,0,0,1
+2131,Dirty Pretty Things,19,0,0,0,1
+2134,Julian Casablancas,13,0,0,0,1
+2136,Serge Gainsbourg,12,3,4,3,2
+2137,Two Door Cinema Club,35,0,0,0,1
+2139,Beach House,27,0,9,0,3
+2143,DevilDriver,14,2,7,2,5
+2146,AFX,12,7,10,6,6
+2150,Fightstar,13,2,15,2,8
+2151,Meshuggah,15,2,17,4,11
+2172,Gojira,11,2,12,4,11
+2176,Michael Bublé,46,3,20,7,23
+2179,50 Cent,35,3,14,9,12
+2183,Heart,17,6,5,3,4
+2184,Maysa,11,10,18,6,15
+2200,We Butter The Bread With Butter,10,2,12,2,8
+2206,Chevelle,20,9,6,2,5
+2210,Attack Attack!,18,2,15,2,8
+2214,The Word Alive,11,2,15,2,8
+2220,Aaliyah,22,3,3,1,21
+2222,Bone Thugs-N-Harmony,10,3,14,9,12
+2226,Snoop Dogg,23,3,14,9,12
+2236,Ice Cube,12,3,14,9,12
+2247,Dr. Dre,17,3,14,9,12
+2252,Mobb Deep,13,3,14,9,12
+2265,Simon & Garfunkel,40,8,5,5,2
+2271,Death from Above 1979,13,0,0,0,3
+2277,Feist,61,8,8,0,14
+2281,Deerhoof,10,4,9,0,3
+2289,Stereolab,17,1,1,0,3
+2341,Twisted Sister,13,6,22,5,19
+2342,Dio,38,2,7,5,2
+2343,KISS,82,6,22,5,19
+2346,Aerosmith,91,6,5,5,19
+2347,Van Halen,54,6,22,5,19
+2352,Creed,38,9,6,2,5
+2362,Monster Magnet,10,6,5,8,17
+2363,Hardcore Superstar,10,6,22,5,19
+2364,The Hellacopters,10,0,0,0,19
+2369,Type O Negative,18,2,7,3,10
+2370,Amorphis,22,2,12,4,11
+2372,Backyard Babies,10,5,2,5,19
+2375,Primus,12,0,0,5,2
+2379,Trivium,32,2,7,4,11
+2380,Godsmack,23,9,6,2,5
+2381,Dethklok,11,2,12,4,11
+2398,Final Fantasy,14,8,8,0,3
+2402,Xiu Xiu,10,7,9,0,3
+2407,Stars,21,0,0,0,3
+2415,Built to Spill,13,0,9,0,3
+2419,Billie Holiday,17,3,20,7,23
+2424,The New Pornographers,16,0,0,0,3
+2425,Copeland,16,0,0,2,7
+2429,Architects,11,2,12,2,8
+2430,From First to Last,16,2,15,2,8
+2432,Porcelain and the Tramps,11,4,13,1,5
+2435,Aloha From Hell,13,5,2,2,5
+2436,Keith Urban,11,8,23,11,20
+2439,Rascal Flatts,21,8,23,11,20
+2440,Juanes,15,11,19,1,18
+2442,Garth Brooks,12,8,23,11,20
+2444,Billy Joel,23,6,5,3,2
+2446,Howard Shore,20,7,9,6,18
+2462,Reik,10,11,19,1,18
+2463,Boston,18,6,5,5,2
+2467,George Strait,11,8,23,11,20
+2469,Peter Gabriel,18,6,17,3,4
+2470,Throbbing Gristle,12,4,13,3,10
+2473,Fantômas,13,4,13,3,10
+2475,Captain Beefheart & His Magic Band,16,3,13,3,10
+2478,Danny Elfman,17,7,9,6,18
+2493,Mr. Bungle,16,4,13,3,10
+2498,Basshunter,23,1,1,1,0
+2500,Scooter,12,1,1,9,12
+2521,Robyn,85,1,1,0,14
+2523,Spice Girls,60,1,1,1,0
+2524,Mando Diao,28,0,0,0,1
+2526,Sunrise Avenue,10,1,4,2,16
+2531,Morrissey,60,0,0,3,4
+2533,The Drums,14,0,0,0,3
+2535,LCD Soundsystem,29,1,1,0,3
+2538,The Pains of Being Pure at Heart,10,0,9,0,3
+2542,My Bloody Valentine,41,0,9,0,3
+2543,Lolene,18,1,1,1,0
+2544,KT Tunstall,33,8,8,0,14
+2546,Vanessa Carlton,18,1,4,1,0
+2548,Wanessa,30,1,1,1,0
+2552,Culture Club,10,4,11,3,4
+2554,Hall & Oates,15,6,5,3,4
+2558,Toto,12,6,17,3,4
+2562,Arcadia,12,4,11,3,4
+2572,Minus the Bear,14,0,0,2,7
+2574,The Fall of Troy,14,2,15,2,7
+2576,Protest The Hero,18,2,12,2,8
+2579,Between the Buried and Me,11,2,12,2,8
+2580,Biffy Clyro,21,0,0,2,7
+2582,Foals,35,0,0,0,1
+2586,Born of Osiris,11,2,12,2,8
+2587,Late of the Pier,14,1,1,0,1
+2591,The Maccabees,11,0,0,0,1
+2595,Slash,23,6,5,5,19
+2600,We Are Scientists,23,0,0,0,1
+2605,Bonobo,44,7,10,6,6
+2606,The Stone Roses,16,0,16,0,1
+2607,The Script,30,1,4,2,5
+2608,City and Colour,36,8,8,2,8
+2610,The Temper Trap,13,0,0,0,1
+2614,Razorlight,26,0,0,0,1
+2616,Nouvelle Vague,26,7,10,0,3
+2617,Pierce the Veil,10,2,15,2,8
+2618,Before Their Eyes,13,2,15,2,8
+2619,VersaEmerge,22,2,15,2,8
+2621,We Came As Romans,10,2,15,2,8
+2624,Frank Zappa,30,6,17,3,10
+2627,Ben Folds,13,8,16,0,3
+2629,Elvis Costello,18,4,11,0,3
+2632,Rufus Wainwright,22,8,8,0,3
+2637,Sublime,28,5,19,8,16
+2638,Ella Fitzgerald,12,3,20,3,10
+2653,A Rocket to the Moon,13,5,2,2,7
+2654,Bloodbath,14,2,12,4,11
+2661,Anberlin,37,9,6,2,5
+2667,The Flashbulb,19,7,10,6,6
+2668,Amon Tobin,25,7,10,6,6
+2671,Kettel,10,7,10,6,6
+2673,Plaid,16,7,10,6,6
+2676,Tycho,10,7,10,6,6
+2677,Bola,10,7,10,6,6
+2681,The Future Sound of London,14,7,10,6,6
+2691,Telefon Tel Aviv,18,7,10,6,6
+2711,Parov Stelar,12,7,10,6,6
+2716,DJ Shadow,20,7,10,9,12
+2738,Bloodhound Gang,17,5,2,2,5
+2744,Machine Head,23,2,7,4,9
+2746,Korpiklaani,15,2,12,4,9
+2747,Дельфин,16,3,11,12,15
+2765,Vader,11,2,12,4,11
+2775,dredg,18,6,17,4,11
+2783,Lenny Kravitz,25,3,3,5,19
+2784,Hanoi Rocks,12,6,22,5,19
+2785,Sixx:A.M.,13,9,6,5,19
+2786,Janis Joplin,41,6,5,5,2
+2787,Whitesnake,42,6,22,5,19
+2788,Joan Jett and the Blackhearts,16,6,5,5,19
+2789,Velvet Revolver,12,9,6,5,19
+2790,CRASHDÏET,15,6,22,5,19
+2794,Alter Bridge,23,9,6,2,5
+2797,Mr. Big,20,6,22,5,19
+2801,High School Musical,28,1,4,1,0
+2815,Maxïmo Park,27,0,0,0,1
+2818,The Bloody Beetroots,14,1,1,6,6
+2821,The Dead Weather,21,0,0,0,1
+2823,Eagles of Death Metal,11,0,0,8,17
+2824,Paul Kalkbrenner,10,7,10,4,11
+2829,Flobots,10,3,14,2,5
+2834,Lynyrd Skynyrd,35,6,5,5,2
+2835,Serj Tankian,21,9,6,2,5
+2836,Scars on Broadway,10,9,6,4,9
+2838,Manowar,20,2,7,4,9
+2839,Automatic Loveletter,17,5,2,2,7
+2840,Dashboard Confessional,35,5,2,2,7
+2842,Stevie Ray Vaughan,17,6,5,5,2
+2843,Trapt,15,9,6,2,5
+2847,Emarosa,16,2,15,2,8
+2850,Underoath,43,2,15,2,8
+2853,Thin Lizzy,15,6,5,5,2
+2855,Cream,33,6,5,5,2
+2861,Rod Stewart,14,6,5,3,2
+2864,Stevie Ray Vaughan and Double Trouble,15,6,5,5,2
+2893,Van Morrison,14,8,5,5,2
+2894,Buddy Guy,10,6,5,5,2
+2899,The Animals,11,6,5,5,2
+2901,ZZ Top,25,6,5,5,2
+2902,Buddy Holly,16,6,5,5,2
+2919,Busta Rhymes,11,3,14,9,12
+2921,Ghostface Killah,16,3,14,9,12
+2923,Lupe Fiasco,24,3,14,9,12
+2936,A Flock of Seagulls,18,4,11,3,4
+2938,Echo & The Bunnymen,29,4,11,3,4
+2939,JLS,11,3,3,1,0
+2940,Dead by April,21,2,12,2,5
+2941,Hinder,16,9,6,2,5
+2956,Adema,20,9,6,2,5
+2959,Eyes Set to Kill,23,2,15,2,8
+2961,Pain,17,4,13,4,11
+2963,Norther,13,2,12,4,11
+2970,Hypocrisy,16,2,12,4,11
+2973,Dokken,11,6,22,5,19
+2977,Kris Allen,35,8,4,1,0
+2983,Detonautas Roque Clube,13,1,4,7,13
+2984,Claudia Leitte,16,10,18,1,0
+2986,Rosa De Saron,11,9,6,7,13
+2987,HEVO84,13,2,15,7,13
+2988,Maria Gadú,18,10,18,7,13
+2990,Shontelle,24,3,3,1,0
+3011,The Stooges,11,5,2,4,9
+3019,Louis Armstrong,11,3,20,5,2
+3028,Converge,19,2,12,2,8
+3030,Bombay Bicycle Club,16,0,0,0,1
+3032,Comeback Kid,11,5,2,2,8
+3046,Zемфира,21,4,11,12,15
+3053,Кино,12,4,11,12,15
+3057,Regina Spektor,92,8,8,0,14
+3063,Luis Miguel,13,11,19,1,18
+3071,Paul McCartney & Wings,15,6,5,5,2
+3074,Jay Vaquer,14,1,4,7,13
+3078,Relient K,24,9,6,2,5
+3081,Sara Bareilles,32,8,8,1,0
+3084,Sick Puppies,17,9,6,2,5
+3097,Matchbox Twenty,25,0,4,2,23
+3109,Sneaker Pimps,20,7,10,6,6
+3110,Fiona Apple,35,8,8,0,14
+3119,Suzanne Vega,13,8,8,3,4
+3164,Flunk,11,7,10,6,6
+3171,James Morrison,29,3,20,7,23
+3173,Ivete Sangalo,24,10,18,1,0
+3184,L'Âme Immortelle,12,4,13,3,10
+3186,Vive la Fête,20,1,1,0,10
+3187,Kudai,13,11,19,1,18
+3193,Belanova,13,11,1,1,18
+3196,Alice in Videoland,10,1,1,3,10
+3197,Theatre of Tragedy,13,2,7,4,18
+3198,Dangerous Muse,13,1,1,1,14
+3200,Cansei de Ser Sexy,82,1,1,0,1
+3201,Kate Bush,42,8,4,3,4
+3205,Mallu Magalhães,16,8,8,7,13
+3206,The Bird and The Bee,13,0,0,0,14
+3227,Wu-Tang Clan,20,3,14,9,12
+3238,Coma,12,9,6,0,16
+3239,Otep,13,9,6,2,5
+3240,Drowning Pool,15,9,6,2,5
+3244,Deathstars,18,4,13,3,10
+3255,Athlete,11,0,16,0,1
+3258,The Shins,35,0,0,0,3
+3259,Blonde Redhead,25,0,0,0,3
+3264,Marillion,15,6,17,5,2
+3279,The Jesus and Mary Chain,20,0,9,3,4
+3280,Cocteau Twins,38,0,9,3,4
+3281,The B-52's,18,4,11,3,4
+3288,Annie,16,1,1,0,14
+3289,Front 242,16,4,13,3,4
+3293,Black Kids,11,0,0,0,14
+3302,Phil Collins,24,6,5,3,4
+3308,Supertramp,14,6,17,3,2
+3313,The Jackson 5,12,3,3,5,2
+3316,Sean Paul,14,3,14,9,12
+3317,Drake,34,3,14,9,12
+3318,Trey Songz,15,3,3,1,21
+3319,Diana Vickers,18,8,8,1,0
+3324,安室奈美恵,26,1,21,10,22
+3328,HorrorPops,10,5,2,2,5
+3333,The Distillers,23,5,2,8,16
+3341,Motion City Soundtrack,16,5,2,2,7
+3354,Black Flag,13,5,2,8,16
+3357,Notorious B.I.G.,12,3,14,9,12
+3364,Fugazi,17,2,15,8,16
+3367,Cinema Bizarre,17,5,2,2,5
+3371,Peter Doherty,13,8,8,0,1
+3373,Plain White T's,34,5,2,2,7
+3375,Ryan Cabrera,10,1,4,1,21
+3376,Jota Quest,10,1,4,7,13
+3382,Os Paralamas do Sucesso,10,10,18,7,13
+3391,Zeca Baleiro,10,10,18,7,13
+3393,Sandy Leah,19,10,18,1,0
+3397,Heidi Montag,28,3,3,1,0
+3398,+44,18,5,2,2,7
+3400,Jet,25,0,0,0,1
+3404,Sky Ferreira,27,1,1,1,14
+3405,Antimatter,10,6,17,4,11
+3411,M83,49,7,9,6,15
+3413,Underworld,12,1,1,6,6
+3417,Ulver,27,2,7,4,11
+3427,Goo Goo Dolls,26,0,4,2,5
+3430,The Cramps,11,5,2,3,10
+3431,Alien Sex Fiend,10,4,13,3,10
+3444,Dead Kennedys,21,5,2,8,16
+3458,The Byrds,14,8,5,5,2
+3460,Sheryl Crow,18,8,8,1,20
+3461,Phantom Planet,10,0,0,0,1
+3462,[unknown],22,1,21,2,5
+3464,Counting Crows,10,0,4,3,10
+3466,Sarah McLachlan,25,8,4,0,18
+3469,Supergrass,15,0,16,0,3
+3470,Rainbow,35,6,5,5,2
+3475,Wolfmother,30,0,0,0,1
+3476,Saxon,14,2,7,4,9
+3481,Yes,22,6,17,5,2
+3488,Corinne Bailey Rae,24,3,20,1,23
+3489,Michelle Branch,21,1,4,1,0
+3501,Mylène Farmer,23,1,4,0,14
+3502,Róisín Murphy,29,1,1,0,14
+3509,Bathory,10,2,7,4,9
+3557,Aqua,10,1,4,2,5
+3563,Saliva,10,9,6,2,5
+3575,Blake Lewis,11,1,1,1,0
+3576,New Kids on the Block,12,3,3,1,20
+3616,Brand New,30,0,0,2,7
+3617,Ray LaMontagne,11,8,8,7,23
+3621,Coheed and Cambria,16,2,15,2,8
+3670,Matisyahu,14,5,19,6,6
+3673,Girl Talk,11,3,3,0,3
+3674,Alizée,14,1,1,0,14
+3676,Richard Ashcroft,17,0,16,0,1
+3686,Caribou,11,1,1,0,3
+3691,Panda Bear,12,8,8,0,3
+3693,Grizzly Bear,29,8,8,0,3
+3700,Atlas Sound,13,0,9,0,3
+3703,Tim Hecker,13,7,10,6,3
+3707,Ratatat,19,1,1,0,3
+3712,The Lonely Island,16,3,14,2,7
+3719,Soulfly,12,2,7,4,9
+3730,Friendly Fires,13,1,1,0,1
+3732,311,10,5,19,5,2
+3737,Against Me!,12,5,2,2,7
+3739,Hole,32,9,6,8,17
+3741,Cazuza,21,10,18,7,13
+3744,Bikini Kill,13,5,2,8,16
+3747,Vanguart,15,8,8,7,13
+3748,Hanson,11,1,4,2,23
+3749,Gavin DeGraw,12,1,4,2,23
+3753,Augustana,14,0,16,2,5
+3754,Third Eye Blind,15,0,4,2,7
+3763,The Corrs,23,8,8,1,20
+3767,The Horrors,24,0,0,0,1
+3768,Soft Cell,23,4,11,3,4
+3769,Shiny Toy Guns,19,1,1,2,8
+3774,Uriah Heep,16,6,5,5,2
+3788,Cynic,13,2,12,4,11
+3792,Bad Brains,10,5,19,8,16
+3797,Blood Red Shoes,12,0,0,0,1
+3827,Dolphin,10,0,10,12,15
+3859,Daughtry,42,9,6,2,5
+3884,Slowdive,17,0,9,0,3
+3892,Soda Stereo,16,11,19,0,1
+3901,The Gathering,13,2,7,4,11
+3902,CocoRosie,28,8,8,0,3
+3920,Bryan Ferry,13,4,11,3,4
+3928,12 Stones,15,9,6,2,5
+3940,Riverside,20,6,17,4,11
+3945,Feeder,13,0,16,0,1
+3946,Puddle of Mudd,13,9,6,2,5
+3966,Modern Talking,13,4,11,3,4
+3988,Mesh,18,4,13,3,4
+3992,Everything but the Girl,14,7,10,6,6
+4024,Benny Benassi,15,1,1,6,6
+4025,The Presets,21,1,1,6,6
+4051,Morphine,10,3,20,0,3
+4058,The Brian Jonestown Massacre,11,0,9,0,17
+4064,Spiritualized,10,0,9,0,1
+4069,The Dandy Warhols,17,0,0,8,17
+4074,Silversun Pickups,13,0,9,0,1
+4079,Wilco,29,0,0,0,3
+4087,Raul Seixas,21,10,18,7,13
+4092,Dinosaur Jr.,14,0,9,0,3
+4104,Scary Kids Scaring Kids,10,2,15,2,8
+4113,Lamb,11,7,10,6,6
+4115,The Vines,20,0,0,0,1
+4118,The Postal Service,27,0,0,0,3
+4123,Mike Oldfield,11,7,9,3,2
+4124,UFO,10,6,5,5,2
+4126,Vangelis,16,7,9,3,2
+4129,The Jam,12,4,2,0,1
+4130,Foreigner,14,6,5,3,4
+4136,Leaves' Eyes,10,2,7,4,18
+4155,Die Ärzte,18,5,2,4,16
+4156,Die Toten Hosen,11,5,2,4,16
+4165,Poison,18,6,22,5,19
+4170,Demon Hunter,13,2,12,2,5
+4177,Switchfoot,28,9,6,2,5
+4179,Staind,19,9,6,2,5
+4180,Europe,20,6,22,5,19
+4189,Alkaline Trio,19,5,2,2,7
+4196,The Gaslight Anthem,12,5,2,2,7
+4218,Pennywise,16,5,2,8,16
+4223,The Spill Canvas,10,0,0,2,7
+4230,The American Dollar,13,7,9,6,15
+4251,The Yardbirds,21,6,5,5,2
+4255,Kill Hannah,11,5,2,2,7
+4260,Julieta Venegas,18,11,19,1,18
+4262,Taking Back Sunday,36,2,15,2,7
+4271,Burzum,19,2,7,4,11
+4291,Drake Bell,12,1,4,1,0
+4308,Client,17,1,1,3,4
+4316,Tricky,23,7,10,6,6
+4346,Walls of Jericho,10,2,12,2,8
+4359,Mudhoney,10,9,6,3,10
+4369,Tom Petty and the Heartbreakers,15,6,5,5,2
+4375,MxPx,11,5,2,8,16
+4384,The Raveonettes,15,0,9,0,3
+4385,Hellogoodbye,20,5,2,2,7
+4432,Our Lady Peace,11,9,6,8,17
+4435,The Bravery,22,0,0,0,1
+4444,Doves,12,0,16,0,1
+4460,Cinderella,15,6,22,5,19
+4541,Lou Reed,14,5,5,5,2
+4560,Brooke Hogan,10,3,3,1,21
+4561,Edward Maya,12,1,1,1,0
+4562,Jason Derülo,32,3,3,1,12
+4565,Doda,10,1,4,1,0
+4566,Amerie,21,3,3,1,21
+4616,Jamie Cullum,22,3,20,7,23
+4618,Ingrid Michaelson,12,8,8,7,23
+4620,Cat Stevens,17,8,8,5,2
+4675,Camel,23,6,17,5,2
+4704,Ladyhawke,32,1,1,0,14
+4706,Sam Sparro,10,1,1,0,14
+4707,Gabriella Cilmi,13,3,3,1,0
+4709,Roberta Sá,11,10,18,7,13
+4716,Vanessa da Mata,19,10,18,7,13
+4732,Fischerspooner,15,1,1,0,10
+4734,Trentemøller,11,7,10,6,6
+4784,"Emerson, Lake & Palmer",12,6,17,5,2
+4790,Gentle Giant,11,6,17,5,2
+4793,Cachorro Grande,15,10,18,0,13
+4810,The Pipettes,10,0,0,0,14
+4814,Natalia Kills,38,1,1,1,0
+4817,La Oreja de Van Gogh,14,11,19,1,18
+4818,Nando Reis,12,10,18,7,13
+4821,NOFX,32,5,2,8,16
+4828,Forfun,24,5,19,7,13
+4850,Strike,16,5,18,7,13
+5000,Take That,21,1,4,3,4
+5027,Le Tigre,14,0,0,0,3
+5030,The Pigeon Detectives,11,0,16,0,1
+5071,Chase & Status,11,1,1,9,12
+5072,Paul Oakenfold,10,1,1,3,6
+5073,Juno Reactor,10,1,1,3,2
+5079,Emilie Autumn,30,4,13,3,10
+5099,Train,14,0,0,0,20
+5149,Uffie,24,1,1,0,14
+5157,Accept,15,2,7,4,9
+5172,Grand Funk Railroad,10,6,5,5,2
+5175,Roger Waters,11,6,17,5,2
+5237,Gustavo Cerati,14,11,19,0,1
+5249,Alejandro Sanz,17,11,19,1,18
+5260,Adam and the Ants,10,4,11,3,4
+5267,Miranda Lambert,14,8,23,11,20
+5299,Swans,10,4,13,3,10
+5306,Dropkick Murphys,12,5,2,8,16
+5310,Zebrahead,11,5,2,2,5
+5414,Camera Obscura,18,0,0,0,3
+5416,Os Mutantes,21,6,17,5,2
+5423,...And You Will Know Us by the Trail of Dead,14,0,0,0,1
+5437,The Hush Sound,15,0,0,2,7
+5439,Hot Hot Heat,15,0,0,0,1
+5441,Lenine,14,10,18,7,13
+5446,Ben Harper,11,8,8,4,9
+5459,Delain,12,2,7,4,18
+5485,Dżem,11,6,5,4,16
+5547,Passion Pit,20,0,0,0,1
+5549,Yo La Tengo,14,0,9,0,3
+5630,Dead Fish,13,5,2,7,13
+5660,Robert Johnson,12,3,20,5,2
+5666,Volbeat,10,2,7,4,11
+5745,Elis Regina,12,10,18,7,13
+5746,Robert Pattinson,17,8,8,1,0
+5767,LeAnn Rimes,15,8,23,11,20
+5772,Mamonas Assassinas,11,5,18,7,13
+5785,Buzzcocks,11,5,2,8,16
+5787,Diana Krall,11,3,20,7,23
+5790,Aimee Mann,12,8,8,0,1
+5844,Jefferson Airplane,19,6,5,5,2
+5890,Elbow,15,0,16,0,1
+5925,Peter Bjorn and John,16,0,0,0,3
+5926,The Sounds,22,0,0,0,3
+5927,Bang Gang,11,7,10,6,15
+5947,LMFAO,12,3,14,9,12
+5950,Cash Cash,15,5,2,2,7
+5966,Circa Survive,17,0,2,2,7
+5969,"Drop Dead, Gorgeous",10,2,15,2,8
+5972,Mute Math,10,0,2,2,5
+5988,Nelly,21,3,14,9,12
+6048,Godspeed You! Black Emperor,14,7,9,6,15
+6120,CPM 22,23,5,2,7,13
+6132,Beeshop,13,5,2,7,13
+6137,Antônio Carlos Jobim,12,10,18,6,15
+6150,Tangerine Dream,10,7,9,3,2
+6151,Stars of the Lid,18,7,9,6,15
+6159,Eluvium,14,7,9,6,15
+6196,Box Car Racer,10,5,2,2,7
+6217,The Radio Dept.,21,0,9,0,3
+6229,Frightened Rabbit,11,8,8,0,3
+6249,Theory of a Deadman,10,9,6,2,5
+6257,Rob Zombie,13,4,13,2,5
+6282,Mägo de Oz,11,2,7,4,9
+6298,Something Corporate,15,5,2,2,7
+6374,Peaches,14,1,1,1,21
+6376,Missy Elliott,10,3,14,1,21
+6453,The Academy Is...,26,5,2,2,7
+6582,Ulrich Schnauss,12,7,10,6,6
+6600,The Rocket Summer,13,5,2,2,7
+6602,Mae,10,0,0,2,7
+6618,D12,12,3,14,9,12
+6626,DMX,11,3,14,9,12
+6678,The John Butler Trio,11,0,0,8,17
+6724,John Frusciante,19,0,0,8,17
+6726,"Albert Hammond, Jr.",10,0,0,0,1
+6730,Mark Lanegan,10,8,8,8,17
+6756,Amiina,17,7,9,6,15
+6759,This Will Destroy You,11,7,9,6,15
+6762,Helios,10,7,10,6,6
+6773,Say Anything,17,5,2,2,7
+6824,Guided by Voices,13,0,0,0,3
+6959,Gary Moore,13,6,5,5,2
+7054,The Alan Parsons Project,12,6,17,3,2
+7056,B.B. King,18,3,20,5,2
+7157,Loreena McKennitt,12,7,9,11,18
+7187,Hard-Fi,12,0,16,0,1
+7194,Aqualung,12,0,0,0,7
+7260,Flogging Molly,11,5,2,8,16
+7324,Empire of the Sun,33,1,1,0,1
+7340,Jay Sean,23,3,3,1,12
+7639,Mudvayne,18,9,6,2,5
+7663,The Futureheads,10,0,0,0,1
+7665,Toro y Moi,11,0,9,0,3
+7781,Clare Maguire,10,8,8,0,14
+7868,Mike Posner,14,3,3,1,0
+8027,Jónsi & Alex,10,7,9,6,15
+8155,Justin Nozuka,11,8,8,1,23
+8589,Frankmusik,22,1,1,0,14
+8594,Joni Mitchell,10,8,8,5,14
+8656,Mansun,10,0,16,0,1
+8676,Au Revoir Simone,11,0,1,0,3
+8710,Moptop,18,0,0,0,1
