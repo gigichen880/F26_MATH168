@@ -4,7 +4,7 @@
 - community_network  : one node per community (sized by #artists), edges =
                        how strongly communities link in the artist k-NN graph
 - jaccard_heatmap    : overlap of artist sets between two partitions
-- matched_bars       : tag vs. listening communities side by side, matched rows
+- side_by_side_bars  : tag and listening communities side by side
 - sankey             : flows of artists from tag to listening communities
 
 Colors follow the reference data-viz palette. Each view keeps one color in
@@ -302,32 +302,33 @@ def jaccard_heatmap(row_lab, col_lab, row_info, col_info, title, subtitle, path,
 # ---------------------------------------------------------------- matched bars
 
 
-def matched_bars(row_lab, col_lab, row_info, col_info, title, subtitle, path,
-                 min_jaccard=0.1, left_name="Tag-based", right_name="Listening-based",
-                 left_color=TAG_COLOR, right_color=LISTEN_COLOR):
-    """Side-by-side bars: left = row partition, right = column partition.
+def side_by_side_bars(row_lab, col_lab, row_info, col_info, title, subtitle, path,
+                      paired=False, min_jaccard=0.1, left_name="Tag-based",
+                      right_name="Listening-based", left_color=TAG_COLOR, right_color=LISTEN_COLOR):
+    """Both partitions' communities side by side: left = rows, right = columns.
 
-    Matched communities (one-to-one, Jaccard >= min_jaccard) share a row, with
-    their Jaccard index printed in the middle. Communities without a match are
-    listed below, on their own side.
+    paired=False (default): each side is simply sorted by community size, so
+    the chart presents the two sets of communities without comparing them.
+    paired=True: communities matched one-to-one (Jaccard >= min_jaccard) share
+    a row, largest pairs first; unmatched communities follow.
     """
-    pairs, un_r, un_c = match_communities(row_lab, col_lab, min_jaccard)
-    pairs.sort(key=lambda p: -(row_info[p[0]][2] + col_info[p[1]][2]))
-    rows = [(r, c, j) for r, c, j in pairs]
-    un_r.sort(key=lambda r: -row_info[r][2])
-    un_c.sort(key=lambda c: -col_info[c][2])
-    n_un = max(len(un_r), len(un_c))
-    rows += [(un_r[i] if i < len(un_r) else None, un_c[i] if i < len(un_c) else None, None)
-             for i in range(n_un)]
+    by_size = lambda info: sorted(info, key=lambda c: -info[c][2])
+    if paired:
+        pairs, un_r, un_c = match_communities(row_lab, col_lab, min_jaccard)
+        pairs.sort(key=lambda p: -(row_info[p[0]][2] + col_info[p[1]][2]))
+        left = [p[0] for p in pairs] + sorted(un_r, key=lambda r: -row_info[r][2])
+        right = [p[1] for p in pairs] + sorted(un_c, key=lambda c: -col_info[c][2])
+    else:
+        left, right = by_size(row_info), by_size(col_info)
+    n = max(len(left), len(right))          # pad the shorter side with empty rows
+    left += [None] * (n - len(left))
+    right += [None] * (n - len(right))
 
-    n = len(rows)
+    n = len(left)
     vmax = max([row_info[r][2] for r in row_info] + [col_info[c][2] for c in col_info])
-    gap = vmax * 0.16
-    SEP = 0.6   # extra vertical space between matched and unmatched rows
-    fig, ax = plt.subplots(figsize=(15, 0.62 * n + 2.6))
-    n_matched = len(pairs)
-    for i, (r, c, j) in enumerate(rows):
-        y = i + (SEP if i >= n_matched else 0)
+    gap = vmax * 0.08
+    fig, ax = plt.subplots(figsize=(15, 0.62 * n + 2.4))
+    for y, (r, c) in enumerate(zip(left, right)):
         if r is not None:
             s = row_info[r][2]
             ax.barh(y, -s, left=-gap, height=0.6, color=left_color, edgecolor=SURFACE, linewidth=2)
@@ -340,16 +341,7 @@ def matched_bars(row_lab, col_lab, row_info, col_info, title, subtitle, path,
             ax.annotate(f"{col_info[c][0]}  ({s})\n{', '.join(col_info[c][1][:3])}",
                         (gap + s, y), xytext=(6, 0), textcoords="offset points",
                         ha="left", va="center", fontsize=8.8, color=TEXT, linespacing=1.3)
-        if j is not None:
-            ax.text(0, y, f"J = {j:.2f}", ha="center", va="center", fontsize=9, color=TEXT_2)
-    n_pairs = len(pairs)
-    if n_un:
-        # unmatched rows were shifted down by SEP (see ys below); line sits in the gap
-        ax.axhline(n_pairs - 0.5 + SEP / 2, color=GRID, linewidth=1.2)
-        ax.text(0, n_pairs - 0.5 + SEP / 2, "no match in the other view", ha="center",
-                va="center", fontsize=9, color=TEXT_2, style="italic",
-                bbox=dict(fc=SURFACE, ec="none", pad=3))
-    ax.set_ylim(n - 0.5 + (SEP if n_un else 0), -1.3)
+    ax.set_ylim(n - 0.5, -1.3)
     ax.set_xlim(-gap - vmax * 2.25, gap + vmax * 2.25)
     ax.axis("off")
     # column headers with view-color swatches
@@ -358,12 +350,10 @@ def matched_bars(row_lab, col_lab, row_info, col_info, title, subtitle, path,
                                color=colr, clip_on=False))
         ax.text(x + (-vmax * 0.08 if ha == "right" else vmax * 0.08), -1.0, f"{name} communities",
                 ha=ha, va="center", fontsize=11, fontweight="bold", color=TEXT)
-    ax.text(0, -1.0, "overlap", ha="center", va="center", fontsize=9, color=TEXT_2)
     _titles(fig, ax, title, subtitle)
     fig.tight_layout()
     fig.savefig(path, dpi=160)
     plt.close(fig)
-    return pairs
 
 
 # ---------------------------------------------------------------- sankey

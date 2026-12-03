@@ -11,7 +11,7 @@ Figures (coarse level):
     03_tag_network.png          community-level network, tag-based
     04_listen_network.png       community-level network, listening-based
     05_jaccard_tag_vs_listen.png  overlap heatmap between the two partitions
-    06_matched_communities.png  tag vs. listening communities side by side
+    06_communities_side_by_side.png  tag and listening communities side by side
     07_sankey_tag_to_listen.png artists flowing from tag to listening communities
 
 Colors: tag-based = blue, listening-based = orange, in every figure.
@@ -85,13 +85,12 @@ def main():
         out / "05_jaccard_tag_vs_listen.png")
     print(f"best-matched pairs: mean Jaccard {np.diag(J).mean():.2f}")
 
-    pairs = fg.matched_bars(
+    fg.side_by_side_bars(
         tag_lab, lis_lab, tag_info, lis_info,
-        "Which communities appear in both views?",
-        "Each row pairs a tag community with its best-matching listening community "
-        "(one-to-one, Jaccard ≥ 0.10). Below the line: communities with no match.",
-        out / "06_matched_communities.png")
-    print(f"matched pairs: {len(pairs)}")
+        "Artist communities from tags and from listening",
+        "Each side sorted by community size. Bar = number of artists; "
+        "text = community name (top tags) and most-listened artists.",
+        out / "06_communities_side_by_side.png")
 
     fg.sankey(
         tag_lab, lis_lab, tag_info, lis_info,
