@@ -24,7 +24,7 @@ from scipy.optimize import linear_sum_assignment
 
 # ---------------------------------------------------------------- style
 
-SURFACE = "#fcfcfb"
+SURFACE = "#ffffff"
 TEXT = "#0b0b0b"
 TEXT_2 = "#52514e"
 MUTED = "#a3a29c"
@@ -33,7 +33,7 @@ TAG_COLOR = "#2a78d6"      # blue: tag-based communities
 LISTEN_COLOR = "#eb6834"   # orange: listening-based communities
 # neutral sequential ramp for comparison heatmaps (surface -> ink)
 GRAY_SEQ = LinearSegmentedColormap.from_list(
-    "seq_gray", ["#fcfcfb", "#e4e3df", "#c3c2b7", "#8a8984", "#52514e", "#2b2b29"])
+    "seq_gray", ["#ffffff", "#e4e3df", "#c3c2b7", "#8a8984", "#52514e", "#2b2b29"])
 
 plt.rcParams.update({
     # Latin first, then fallbacks for Japanese/Cyrillic and Korean artist names
