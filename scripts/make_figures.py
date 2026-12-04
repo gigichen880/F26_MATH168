@@ -77,8 +77,14 @@ def main():
         "(each community's 2 strongest shown).",
         out / "04_listen_network.png", color=fg.LISTEN_COLOR)
 
+    # Figures 5-7: listening communities are numbered by size (1 = largest)
+    # instead of named by tags, since tags were not used to build them.
+    ranked = sorted(lis_info, key=lambda c: -lis_info[c][2])
+    lis_numbered = {c: (f"Community {i}", lis_info[c][1], lis_info[c][2])
+                    for i, c in enumerate(ranked, start=1)}
+
     J = fg.jaccard_heatmap(
-        tag_lab, lis_lab, tag_info, lis_info,
+        tag_lab, lis_lab, tag_info, lis_numbered,
         "Do tags and listening produce the same communities?",
         "Jaccard overlap of artist sets, 10 largest communities in each view. "
         "Columns reordered so best matches sit on the diagonal.",
@@ -86,14 +92,14 @@ def main():
     print(f"best-matched pairs: mean Jaccard {np.diag(J).mean():.2f}")
 
     fg.side_by_side_bars(
-        tag_lab, lis_lab, tag_info, lis_info,
+        tag_lab, lis_lab, tag_info, lis_numbered,
         "Artist communities from tags and from listening",
-        "Each side sorted by community size. Bar = number of artists; "
-        "text = community name (top tags) and most-listened artists.",
+        "Each side sorted by community size. Bar = number of artists. Tag communities are named "
+        "by their top tags; listening communities are numbered by size.",
         out / "06_communities_side_by_side.png")
 
     fg.sankey(
-        tag_lab, lis_lab, tag_info, lis_info,
+        tag_lab, lis_lab, tag_info, lis_numbered,
         "How artists move from tag communities to listening communities",
         "Block height = number of artists; ribbon width = artists shared by the two communities "
         "(flows under 8 artists not drawn).",
