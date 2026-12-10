@@ -1,3 +1,8 @@
 homework/
 .DS_Store
 **/.DS_Store
+.python_deps/
+.python_cache/
+__pycache__/
+*.pyc
+.venv/

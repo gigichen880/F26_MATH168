@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": {
+    "membership_rows": 144,
+    "unique_membership_users": 144,
+    "community_sizes": {
+      "0": 7,
+      "1": 51,
+      "2": 86
+    },
+    "all_supplied_ids_in_listening_data": true,
+    "all_supplied_ids_in_friendship_data": true,
+    "raw_directed_friendship_rows": 25434,
+    "unique_undirected_friendships": 12717,
+    "raw_friendships_are_exactly_reciprocal": true,
+    "raw_friendship_rows_are_unique": true,
+    "no_self_friendships": true,
+    "induced_degree_sum_equals_twice_induced_edges": true,
+    "external_degree_sum_equals_external_edges": true,
+    "permutation_preserves_graph_and_group_sizes": true
+  },
+  "scope_warning": "Statistics use the friendship subgraph induced by the 144 supplied users; friendships to users outside this set are coverage, not mixing, information. Community discovery and comparison on the same data would be circular, so the supplied taste labels are treated as fixed input."
+}

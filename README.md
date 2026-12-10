@@ -19,6 +19,34 @@ The dataset was released for the 2nd International Workshop on Information
 Heterogeneity and Fusion in Recommender Systems (HetRec 2011), held at ACM
 RecSys 2011.
 
+## Research task: friendship–taste similarity
+
+The repository contains two reproducible friendship analyses:
+
+- [Matched-pair homophily](friendship_homophily/README.md) compares taste
+  similarity for friends and degree- and activity-matched non-friends.
+- [Taste-community alignment](friendship_community_comparison/README.md) tests
+  how friendships are distributed across the three listening-based communities.
+
+This project tests **music-taste homophily**: whether users connected in the
+Last.fm friendship network have more similar listening preferences than users
+who are not connected. First, aggregate the tag assignments into an
+artist–tag profile, where each artist is represented by the user-generated
+descriptors applied to it. Then represent each user by the weighted combination
+of the tag profiles of the artists they listen to, using `weight` from
+`user_artists.dat` (optionally transformed as `log(1 + weight)` so extremely
+large play counts do not dominate). Formally, if `W` is the user–artist
+listening matrix and `T` is the artist–tag matrix, the user taste matrix is
+`X = WT`. After normalizing the rows of `X`, compare cosine similarity for
+friend pairs in `user_friends.dat` against matched non-friend pairs or a
+degree-preserving randomized network. Significantly higher similarity among
+friends would support friendship–taste homophily, although it would show an
+association rather than whether friendship caused shared taste. This task is
+inspired by [Duricic et al. (2021)](https://doi.org/10.1145/3487351.3492706),
+who studied Last.fm friendship homophily using artist profiles and preferences
+for mainstream, novel, and diverse music; here, tags provide a more semantic
+description of listening taste.
+
 ## Dataset structure and mappings
 
 All data files are in [`hetrec2011-lastfm-2k/`](hetrec2011-lastfm-2k/). The
