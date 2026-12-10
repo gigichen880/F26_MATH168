@@ -20,6 +20,13 @@ RecSys 2011.
 
 ## Research task: friendship–taste similarity
 
+The repository contains two reproducible friendship analyses:
+
+- [Matched-pair homophily](friendship_homophily/README.md) compares taste
+  similarity for friends and degree- and activity-matched non-friends.
+- [Taste-community alignment](friendship_community_comparison/README.md) tests
+  how friendships are distributed across the three listening-based communities.
+
 This project tests **music-taste homophily**: whether users connected in the
 Last.fm friendship network have more similar listening preferences than users
 who are not connected. First, aggregate the tag assignments into an

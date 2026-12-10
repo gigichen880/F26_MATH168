@@ -9,18 +9,17 @@ music tastes than degree- and activity-matched non-friends.
 ```text
 friendship_homophily/
 ├── README.md
-├── friendship_homophily.py       # Complete Python implementation
+├── friendship_homophily.py       # Profiles, matching, inference, and plots
 ├── requirements.txt              # Python dependencies
 └── results/
-    ├── FRIENDSHIP_HOMOPHILY.md    # Methods, results, limitations, presentation script
-    ├── figures/                   # Presentation figures
-    └── tables/                    # Summary, balance, and pair-level CSV outputs
+    ├── FRIENDSHIP_HOMOPHILY.md    # Methods, results, and limitations
+    ├── figures/                   # Similarity distributions, effects, and permutation null
+    └── tables/                    # Profile counts, balance, effects, and individual pair scores
 ```
 
-The raw dataset remains in the repository-level
-`hetrec2011-lastfm-2k/` directory. The Python script
-locates that dataset and writes into this directory regardless of the current
-working directory.
+The script reads `user_artists.dat`, `user_friends.dat`, and
+`user_taggedartists.dat` from the repository-level `hetrec2011-lastfm-2k/`
+directory. All paths are resolved relative to the script.
 
 ## Python quick start
 
@@ -33,7 +32,16 @@ python3 -m pip install -r friendship_homophily/requirements.txt
 python3 friendship_homophily/friendship_homophily.py
 ```
 
-The script writes [CSV tables](results/tables/) and [PNG figures](results/figures/).
+The fixed seed reproduces the matching, 2,000 paired bootstrap resamples, and
+1,000 profile permutations per representation. Running the script regenerates
+the [CSV tables](results/tables/) and [PNG figures](results/figures/) in place.
+
+Matching pairs users by their joint friendship-degree and listening-activity
+bins. The same matched pairs are used for the log-weighted tag-semantic profile
+and the three artist profiles (log counts, binary listening, and raw counts).
+The permutation test shuffles complete profiles across users while preserving
+both lists of pairs. The bootstrap intervals summarize the observed pair-level
+gaps descriptively because individual users can appear in multiple pairs.
 
 ## Main result
 

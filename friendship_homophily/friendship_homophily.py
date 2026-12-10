@@ -49,8 +49,6 @@ PERMUTATION_REPETITIONS = 1_000
 DATA_DIR = ROOT / "hetrec2011-lastfm-2k"
 TABLE_DIR = ANALYSIS_DIR / "results" / "tables"
 FIGURE_DIR = ANALYSIS_DIR / "results" / "figures"
-TABLE_DIR.mkdir(parents=True, exist_ok=True)
-FIGURE_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def row_l2_normalize(matrix: sparse.spmatrix) -> sparse.csr_matrix:
@@ -154,11 +152,85 @@ def bootstrap_mean_interval(
 
 
 def standardized_mean_difference(x: np.ndarray, y: np.ndarray) -> float:
+    """Scale the mean difference by the pooled endpoint standard deviation."""
     pooled_sd = np.sqrt((x.var(ddof=1) + y.var(ddof=1)) / 2)
     return float((x.mean() - y.mean()) / pooled_sd)
 
 
+def permuted_similarity_gaps(
+    similarity: np.ndarray,
+    friend_u: np.ndarray,
+    friend_v: np.ndarray,
+    matched_u: np.ndarray,
+    matched_v: np.ndarray,
+    rng: np.random.Generator,
+) -> np.ndarray:
+    """Reassign whole profiles while keeping the two pair lists fixed."""
+    gaps = np.empty(PERMUTATION_REPETITIONS)
+    for repetition in range(PERMUTATION_REPETITIONS):
+        # Use the same reassigned profile wherever a user appears in either list.
+        reassigned = rng.permutation(similarity.shape[0])
+        shuffled_friends = similarity[reassigned[friend_u], reassigned[friend_v]]
+        shuffled_matches = similarity[reassigned[matched_u], reassigned[matched_v]]
+        gaps[repetition] = shuffled_friends.mean() - shuffled_matches.mean()
+    return gaps
+
+
+def plot_permutation_test(
+    shuffled_gaps: np.ndarray,
+    observed_gap: float,
+    exceedances: int,
+    p_value: float,
+) -> None:
+    """Show the primary test's shuffled and observed mean similarity gaps."""
+    fig, (zoom, full) = plt.subplots(
+        1, 2, figsize=(10.6, 4.2), sharey=True, layout="constrained"
+    )
+    fig.suptitle("Permutation test for log-weighted tag profiles", fontsize=16)
+    fig.supxlabel(
+        "Mean cosine similarity of friends − mean cosine similarity of matched non-friends",
+        fontsize=11,
+    )
+    bins = np.histogram_bin_edges(shuffled_gaps, bins=24)
+    for ax in (zoom, full):
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", alpha=0.25)
+        ax.spines[["top", "right"]].set_visible(False)
+
+    zoom.hist(shuffled_gaps, bins=bins, color="#4C78A8", edgecolor="white")
+    zoom.set_title("Shuffled gaps up close", loc="left")
+    zoom.set_ylabel("Number of shuffles")
+    full.hist(shuffled_gaps, bins=bins, color="#4C78A8")
+    full.set_title("Shuffled and observed gaps", loc="left")
+    full.axvline(observed_gap, color="#C45C0A", linestyle="--", linewidth=2)
+    full.annotate(
+        f"Observed {observed_gap:+.3f}",
+        xy=(observed_gap, 0.94),
+        xycoords=("data", "axes fraction"),
+        xytext=(-8, 0),
+        textcoords="offset points",
+        ha="right",
+        va="top",
+        color="#A74B08",
+        fontweight="bold",
+    )
+    full.text(
+        0.51,
+        0.5,
+        f"{exceedances:,} of {len(shuffled_gaps):,} shuffles reached\n"
+        f"or exceeded the observed gap\nOne-sided $p \\approx {p_value:.6f}$",
+        transform=full.transAxes,
+        ha="center",
+        va="center",
+        linespacing=1.5,
+    )
+    fig.savefig(FIGURE_DIR / "semantic_permutation_test.png", dpi=300)
+    plt.close(fig)
+
+
 def main() -> None:
+    TABLE_DIR.mkdir(parents=True, exist_ok=True)
+    FIGURE_DIR.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(SEED)
     print("Loading data...")
     user_artists = pd.read_csv(DATA_DIR / "user_artists.dat", sep="\t")
@@ -208,7 +280,7 @@ def main() -> None:
         np.column_stack([degree_bin, activity_bin]), axis=0, return_inverse=True
     )
 
-    # User-artist listening matrices.
+    # All profiles share the same user indices so either pair list can index them.
     shape = (n_users, n_artists)
     user_index = user_artists["u"].to_numpy()
     artist_index = user_artists["a"].to_numpy()
@@ -229,6 +301,8 @@ def main() -> None:
         (tag_frequency >= 5) & (tag_frequency <= 0.5 * n_tagged_artists)
     ]
 
+    # Estimate overall tag prevalence from the tag data and build matrix rows
+    # only for artists in the listening data.
     filtered_tags = tag_triples.loc[
         tag_triples["tagID"].isin(retained_tags)
         & tag_triples["artistID"].isin(artist_to_index)
@@ -258,12 +332,13 @@ def main() -> None:
     )
     T_artist = row_l2_normalize(T_artist)
 
-    profiles = {
-        "Tag-semantic (log weights)": row_l2_normalize(W_log @ T_artist),
-        "Direct listening (log weights)": row_l2_normalize(W_log),
-        "Direct listening (binary)": row_l2_normalize(W_binary),
-        "Direct listening (raw weights)": row_l2_normalize(W_raw),
-    }
+    # Each entry ties its stable CSV column prefix to its display label and matrix.
+    profiles = (
+        ("semantic_log", "Tag-semantic (log weights)", W_log @ T_artist),
+        ("listening_log", "Direct listening (log weights)", W_log),
+        ("listening_binary", "Direct listening (binary)", W_binary),
+        ("listening_raw", "Direct listening (raw weights)", W_raw),
+    )
 
     print("Matching friendships to degree/activity-stratified non-friends...")
     matched_u, matched_v, replacement_strata = match_nonfriends(
@@ -298,10 +373,6 @@ def main() -> None:
     )
 
     print("Computing similarities, intervals, and permutation tests...")
-    similarity_matrices = {
-        name: (profile @ profile.T).toarray()
-        for name, profile in profiles.items()
-    }
     pair_results = pd.DataFrame(
         {
             "match_id": np.arange(1, len(friends) + 1),
@@ -311,17 +382,13 @@ def main() -> None:
             "matched_nonfriend_user2": user_ids[matched_v],
         }
     )
-    column_stems = [
-        "semantic_log",
-        "listening_log",
-        "listening_binary",
-        "listening_raw",
-    ]
     summary_rows = []
 
-    for (profile_name, similarity), stem in zip(
-        similarity_matrices.items(), column_stems
-    ):
+    for stem, profile_name, matrix in profiles:
+        # Unit rows turn dot products into cosine similarities. Build one dense
+        # similarity matrix at a time for fast lookup during the permutations.
+        profile = row_l2_normalize(matrix)
+        similarity = (profile @ profile.T).toarray()
         friend_similarity = similarity[friend_u, friend_v]
         nonfriend_similarity = similarity[matched_u, matched_v]
         differences = friend_similarity - nonfriend_similarity
@@ -334,12 +401,16 @@ def main() -> None:
             differences, BOOTSTRAP_REPETITIONS, rng
         )
         observed = differences.mean()
-        permutation_differences = np.empty(PERMUTATION_REPETITIONS)
-        for repetition in range(PERMUTATION_REPETITIONS):
-            permutation = rng.permutation(n_users)
-            permutation_differences[repetition] = (
-                similarity[permutation[friend_u], permutation[friend_v]].mean()
-                - similarity[permutation[matched_u], permutation[matched_v]].mean()
+        permutation_differences = permuted_similarity_gaps(
+            similarity, friend_u, friend_v, matched_u, matched_v, rng
+        )
+
+        # Include the observed assignment in the Monte Carlo calculation.
+        exceedances = np.count_nonzero(permutation_differences >= observed)
+        p_one_sided = (1 + exceedances) / (PERMUTATION_REPETITIONS + 1)
+        if stem == "semantic_log":
+            plot_permutation_test(
+                permutation_differences, observed, exceedances, p_one_sided
             )
 
         summary_rows.append(
@@ -358,10 +429,7 @@ def main() -> None:
                 "ci_95_lower": ci_lower,
                 "ci_95_upper": ci_upper,
                 "paired_standardized_effect": observed / differences.std(ddof=1),
-                "qap_p_one_sided": (
-                    1 + np.count_nonzero(permutation_differences >= observed)
-                )
-                / (PERMUTATION_REPETITIONS + 1),
+                "qap_p_one_sided": p_one_sided,
                 "qap_p_two_sided": (
                     1
                     + np.count_nonzero(
@@ -411,8 +479,41 @@ def main() -> None:
         TABLE_DIR / "homophily_profile_summary.csv", index=False
     )
 
-    # Forest plot.
-    fig, ax = plt.subplots(figsize=(8, 4.6))
+    plot_effects(summary)
+    plot_semantic_distributions(
+        pair_results["semantic_log_friend"].to_numpy(),
+        pair_results["semantic_log_matched_nonfriend"].to_numpy(),
+    )
+
+    print("\nMain results:")
+    print(
+        summary[
+            [
+                "profile",
+                "friend_mean",
+                "matched_nonfriend_mean",
+                "mean_difference",
+                "ci_95_lower",
+                "ci_95_upper",
+                "qap_p_one_sided",
+            ]
+        ].to_string(index=False)
+    )
+    print(
+        "Maximum absolute matching SMD:",
+        f"{balance['standardized_mean_difference'].abs().max():.4f}",
+    )
+
+
+def plot_effects(summary: pd.DataFrame) -> None:
+    """Plot the four gaps with descriptive intervals and permutation p-values."""
+    fig, (ax, stats_ax) = plt.subplots(
+        1,
+        2,
+        figsize=(10.5, 4.2),
+        gridspec_kw={"width_ratios": [1.65, 1]},
+        layout="constrained",
+    )
     positions = np.arange(len(summary))[::-1]
     effects = summary["mean_difference"].to_numpy()
     lower = summary["ci_95_lower"].to_numpy()
@@ -430,26 +531,42 @@ def main() -> None:
         markersize=7,
     )
     ax.set_yticks(positions, summary["profile"])
-    ax.set_xlabel("Friend similarity - matched non-friend similarity")
-    ax.set_title(
-        "Friends have more similar music tastes than matched non-friends\n"
-        "Mean cosine-similarity difference with paired bootstrap 95% intervals",
-        loc="left",
-        fontsize=14,
-        pad=12,
+    ax.set_ylim(-0.5, positions[0] + 0.85)
+    ax.set_xlabel("Mean cosine similarity gap (friends − matched non-friends)")
+    fig.suptitle(
+        "Friends have more similar music tastes than matched non-friends",
+        x=0.02,
+        ha="left",
+        fontsize=15,
     )
     ax.tick_params(axis="y", length=0)
     ax.grid(axis="x", alpha=0.25)
     ax.spines[["top", "right", "left"]].set_visible(False)
-    fig.tight_layout()
+    stats_ax.set_ylim(ax.get_ylim())
+    stats_ax.set_axis_off()
+    heading_y = positions[0] + 0.58
+    stats_ax.text(0.02, heading_y, "Gap [95% interval]", fontweight="bold")
+    stats_ax.text(0.76, heading_y, "One-sided $p$", ha="center", fontweight="bold")
+    for position, row in zip(positions, summary.itertuples(index=False)):
+        stats_ax.text(
+            0.02,
+            position,
+            f"{row.mean_difference:+.3f} [{row.ci_95_lower:.3f}, {row.ci_95_upper:.3f}]",
+            va="center",
+        )
+        stats_ax.text(
+            0.76, position, f"{row.qap_p_one_sided:.6f}", ha="center", va="center"
+        )
     fig.savefig(
         FIGURE_DIR / "homophily_effects.png", dpi=300, bbox_inches="tight"
     )
     plt.close(fig)
 
-    # Primary semantic-similarity distribution plot.
-    friend_semantic = pair_results["semantic_log_friend"].to_numpy()
-    nonfriend_semantic = pair_results["semantic_log_matched_nonfriend"].to_numpy()
+
+def plot_semantic_distributions(
+    friend_semantic: np.ndarray, nonfriend_semantic: np.ndarray
+) -> None:
+    """Plot the primary metric's distributions and group means."""
     grid = np.linspace(0, 1, 400)
     fig, ax = plt.subplots(figsize=(7.5, 4.8))
     for values, label, color in [
@@ -478,26 +595,6 @@ def main() -> None:
         bbox_inches="tight",
     )
     plt.close(fig)
-
-    print("\nMain results:")
-    print(
-        summary[
-            [
-                "profile",
-                "friend_mean",
-                "matched_nonfriend_mean",
-                "mean_difference",
-                "ci_95_lower",
-                "ci_95_upper",
-                "qap_p_one_sided",
-            ]
-        ].to_string(index=False)
-    )
-    print(
-        "Maximum absolute matching SMD:",
-        f"{balance['standardized_mean_difference'].abs().max():.4f}",
-    )
-
 
 if __name__ == "__main__":
     main()

@@ -47,7 +47,7 @@ The mean paired difference was defined as
 \left(s_{i,\text{friend}}-s_{i,\text{matched non-friend}}\right).
 ```
 
-Paired bootstrap resampling with 2,000 repetitions produced a descriptive 95% interval. The permutation test randomly reassigned taste profiles to user nodes 1,000 times while holding friendship and matched-pair structures fixed. This preserves the repeated-user structure of the network. With 1,000 permutations, the smallest reportable Monte Carlo p-value is $1/(1000+1)\approx0.000999$, reported as $p<0.001$.
+Paired bootstrap resampling with 2,000 repetitions produced a descriptive 95% interval. The permutation test randomly reassigned whole taste profiles across all users 1,000 times while holding both pair lists fixed. A user kept the same reassigned profile in every pair within a shuffle, preserving the repeated-user structure of the network. With 1,000 permutations, the smallest reportable Monte Carlo p-value is $1/(1000+1)\approx0.000999$, reported as $p<0.001$.
 
 ## Results
 
@@ -62,11 +62,15 @@ Under the primary measure, friends' mean similarity was 0.682 compared with 0.50
 
 ![Estimated friendship-homophily effects](figures/homophily_effects.png)
 
-**Figure 1.** Mean cosine-similarity differences between friends and degree/activity-matched non-friends. Error bars are paired bootstrap 95% intervals.
+**Figure 1.** Mean cosine-similarity differences between 12,717 friendship pairs and 12,717 degree- and activity-matched non-friend pairs. Error bars show descriptive paired bootstrap 95% intervals. The right column gives the one-sided global node-label permutation p-value for each profile. For all four profiles, zero of 1,000 shuffled gaps reached the observed gap, so the reported value is the Monte Carlo minimum of $1/1001\approx0.000999$.
 
 ![Tag-semantic similarity distributions](figures/semantic_similarity_distributions.png)
 
-**Figure 2.** Distribution of tag-semantic cosine similarity for all 12,717 unique friend pairs and the 12,717 matched non-friend pairs. Dashed lines mark group means.
+**Figure 2.** Distribution of cosine similarity for the log-weighted tag-semantic profiles of 12,717 unique friend pairs and 12,717 matched non-friend pairs. Dashed lines mark the observed group means.
+
+![Permutation test for the log-weighted tag-semantic profiles](figures/semantic_permutation_test.png)
+
+**Figure 3.** Each shuffle gives one mean similarity gap across the two sets of 12,717 pairs. The left panel zooms in on the 1,000 gaps obtained by reassigning profiles across users. The right panel shows the same draws alongside the observed gap of 0.180. Zero draws reached or exceeded it, giving a one-sided Monte Carlo $p=1/1001\approx0.000999$.
 
 ## Report-ready paragraph
 
@@ -94,4 +98,4 @@ python3 -m pip install -r friendship_homophily/requirements.txt
 python3 friendship_homophily/friendship_homophily.py
 ```
 
-The script writes the [summary](tables/homophily_summary.csv), [matching balance](tables/homophily_matching_balance.csv), [profile counts](tables/homophily_profile_summary.csv), [pair-level similarities](tables/homophily_pair_similarities.csv), and both figures above.
+The script writes the [summary](tables/homophily_summary.csv), [matching balance](tables/homophily_matching_balance.csv), [profile counts](tables/homophily_profile_summary.csv), [pair-level similarities](tables/homophily_pair_similarities.csv), and the three figures above.
