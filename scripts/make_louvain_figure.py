@@ -76,8 +76,6 @@ def main():
     # right: formula + worked numbers
     tx = fig.add_axes([0.50, 0.10, 0.49, 0.74])
     tx.axis("off")
-    tx.text(0, 0.93, "Gain from moving node $i$ into community $C$", fontsize=12,
-            fontweight="bold", color=INK, transform=tx.transAxes)
     tx.text(0, 0.74, r"$\Delta Q \;=\; \dfrac{k_{i,in}}{m} \;-\; \gamma\,\dfrac{\Sigma_{tot}\,k_i}{2m^2}$",
             fontsize=22, color=INK, transform=tx.transAxes)
     defs = [
@@ -104,10 +102,8 @@ def main():
             "merges each community into a single node, and starts again.",
             fontsize=10, color=INK_2, transform=tx.transAxes, style="italic")
 
-    fig.suptitle("Louvain: when does a node join a community?", x=0.02, y=0.97, ha="left",
-                 fontsize=14, fontweight="bold")
     out = ROOT / "outputs" / "figures" / "louvain_delta_q.png"
-    fig.savefig(out, dpi=170)
+    fig.savefig(out, dpi=170, bbox_inches="tight", pad_inches=0.15)
     print(f"ΔQ(C) = {dq_c:.4f}, ΔQ(D) = {dq_d:.4f}  |  {v}  {vd}")
     print(f"wrote {out}")
 

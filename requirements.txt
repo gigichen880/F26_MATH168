@@ -7,3 +7,5 @@ matplotlib
 jupyter
 # optional: embedding-based tag merging and method B
 sentence-transformers
+leidenalg
+igraph

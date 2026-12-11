@@ -47,8 +47,10 @@ plt.rcParams.update({
 
 
 def _titles(fig, ax, title, subtitle, pad=8):
-    fig.suptitle(title, x=0.01, ha="left", fontsize=14, fontweight="bold")
-    ax.set_title(subtitle, fontsize=10, fontweight="normal", color=TEXT_2, pad=pad)
+    """Figures carry no title or subtitle (captions are written in the report).
+
+    title/subtitle are still accepted so the calling code documents each figure.
+    """
 
 
 # ---------------------------------------------------------------- naming
@@ -104,7 +106,7 @@ def community_overview(info, title, subtitle, path, color=TAG_COLOR, max_rows=No
                   loc="left", fontsize=9)
     _titles(fig, ax, title, subtitle)
     fig.tight_layout()
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
 
 
@@ -206,7 +208,7 @@ def community_network(G, labels, info, title, subtitle, path, color=TAG_COLOR,
         if score == 0:
             break
     fig, _, _ = _draw_network(B, best[1], info, title, subtitle, color)
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
     return best[0]
 
@@ -294,7 +296,7 @@ def jaccard_heatmap(row_lab, col_lab, row_info, col_info, title, subtitle, path,
     cb.outline.set_visible(False)
     _titles(fig, ax, title, subtitle, pad=10)
     fig.tight_layout()
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
     return J
 
@@ -352,7 +354,7 @@ def side_by_side_bars(row_lab, col_lab, row_info, col_info, title, subtitle, pat
                 ha=ha, va="center", fontsize=11, fontweight="bold", color=TEXT)
     _titles(fig, ax, title, subtitle)
     fig.tight_layout()
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
 
 
@@ -476,5 +478,5 @@ def sankey(left_lab, right_lab, left_info, right_info, title, subtitle, path,
                 fontweight="bold", color=TEXT)
     _titles(fig, ax, title, subtitle)
     fig.tight_layout()
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=160, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
