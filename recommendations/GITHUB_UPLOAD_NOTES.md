@@ -11,8 +11,8 @@ python -m pip install -r requirements.txt
 python -m pytest tests -q --basetemp=outputs/pytest_temp
 python -m src.experiments --data-dir ../hetrec2011-lastfm-2k --output outputs/run_new
 python -m src.verify --data-dir ../hetrec2011-lastfm-2k --output outputs/run_new
-python -m src.reporting --output outputs/run_new --execute-notebook
-python -m src.finalize --output outputs/run_new
+python -m src.reporting --data-dir ../hetrec2011-lastfm-2k --output outputs/run_new --execute-notebook
+python -m src.finalize --data-dir ../hetrec2011-lastfm-2k --output outputs/run_new
 ```
 
 ## Included and local-only files
